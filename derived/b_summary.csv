@@ -1,0 +1,1921 @@
+set,gain,scenario,monitor,metric,mean,ci95_half
+drift,0.0,Communication delay,"Composite, CUSUM",delay,98.37604629785736,0.15921870857770912
+drift,0.0,Communication delay,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.0,Communication delay,"Composite, CUSUM",recall,0.031400000000000004,0.0028851743183900347
+drift,0.0,Communication delay,"Composite, EWMA (GADMM)",delay,98.50860707249782,0.17739652803354852
+drift,0.0,Communication delay,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.0,Communication delay,"Composite, EWMA (GADMM)",recall,0.0294,0.003603707795327077
+drift,0.0,Communication delay,"Composite, memoryless",delay,98.50280210572501,0.256859316022708
+drift,0.0,Communication delay,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.0,Communication delay,"Composite, memoryless",recall,0.028600000000000004,0.004912348922632691
+drift,0.0,Communication delay,"Maximum channel, EWMA",delay,98.43868399508516,0.16398121729224088
+drift,0.0,Communication delay,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.0,Communication delay,"Maximum channel, EWMA",recall,0.028600000000000004,0.0032729695783987518
+drift,0.0,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.0,Communication delay,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.0,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.0,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.0,Communication delay,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.0,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.0,Objective conflict,"Composite, CUSUM",delay,98.61624813506555,0.23492552902196587
+drift,0.0,Objective conflict,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.0,Objective conflict,"Composite, CUSUM",recall,0.027100000000000003,0.0038809897752948336
+drift,0.0,Objective conflict,"Composite, EWMA (GADMM)",delay,98.74194178373014,0.15075246524854835
+drift,0.0,Objective conflict,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.0,Objective conflict,"Composite, EWMA (GADMM)",recall,0.0242,0.003266013205861875
+drift,0.0,Objective conflict,"Composite, memoryless",delay,98.69431316214987,0.22663554994733862
+drift,0.0,Objective conflict,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.0,Objective conflict,"Composite, memoryless",recall,0.0246,0.0023892873064102938
+drift,0.0,Objective conflict,"Maximum channel, EWMA",delay,98.7590487436745,0.270376443941396
+drift,0.0,Objective conflict,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.0,Objective conflict,"Maximum channel, EWMA",recall,0.024700000000000003,0.004673300126742963
+drift,0.0,Objective conflict,"Objective, EWMA",delay,98.84041386150693,0.16657648543741502
+drift,0.0,Objective conflict,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.0,Objective conflict,"Objective, EWMA",recall,0.0216,0.00290481494215144
+drift,0.0,Objective conflict,"Objective, memoryless",delay,98.72254164315143,0.2198990331030218
+drift,0.0,Objective conflict,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.0,Objective conflict,"Objective, memoryless",recall,0.0242,0.0029935025056163035
+drift,0.0,Policy update,"Composite, CUSUM",delay,98.4710377152415,0.2220412750574127
+drift,0.0,Policy update,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.0,Policy update,"Composite, CUSUM",recall,0.030200000000000005,0.0045092080586305
+drift,0.0,Policy update,"Composite, EWMA (GADMM)",delay,98.53304661071097,0.23588489348906339
+drift,0.0,Policy update,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.0,Policy update,"Composite, EWMA (GADMM)",recall,0.027199999999999995,0.003012436929095771
+drift,0.0,Policy update,"Composite, memoryless",delay,98.71290209880128,0.23677462477276734
+drift,0.0,Policy update,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.0,Policy update,"Composite, memoryless",recall,0.0241,0.004702409985972415
+drift,0.0,Policy update,"Maximum channel, EWMA",delay,98.64454884255147,0.13426464952941292
+drift,0.0,Policy update,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.0,Policy update,"Maximum channel, EWMA",recall,0.026500000000000003,0.0026391833565979055
+drift,0.0,Policy update,"Objective, EWMA",delay,98.78159087854787,0.21871751245375307
+drift,0.0,Policy update,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.0,Policy update,"Objective, EWMA",recall,0.023399999999999997,0.004173937098161296
+drift,0.0,Policy update,"Objective, memoryless",delay,98.90457799884771,0.2897657419145199
+drift,0.0,Policy update,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.0,Policy update,"Objective, memoryless",recall,0.0223,0.004397489745336607
+drift,0.0,Reward bias,"Composite, CUSUM",delay,98.65887594278762,0.2290855410161781
+drift,0.0,Reward bias,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.0,Reward bias,"Composite, CUSUM",recall,0.027200000000000002,0.004182102617081085
+drift,0.0,Reward bias,"Composite, EWMA (GADMM)",delay,98.83953316037659,0.1780160905876192
+drift,0.0,Reward bias,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.0,Reward bias,"Composite, EWMA (GADMM)",recall,0.022899999999999997,0.003153526059309456
+drift,0.0,Reward bias,"Composite, memoryless",delay,98.64744040916595,0.19899950401598335
+drift,0.0,Reward bias,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.0,Reward bias,"Composite, memoryless",recall,0.0259,0.003413284578888332
+drift,0.0,Reward bias,"Maximum channel, EWMA",delay,98.60697011791942,0.2338824783351981
+drift,0.0,Reward bias,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.0,Reward bias,"Maximum channel, EWMA",recall,0.0269,0.003746813396755062
+drift,0.0,Reward bias,"Objective, EWMA",delay,98.6565254735586,0.2514120746145769
+drift,0.0,Reward bias,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.0,Reward bias,"Objective, EWMA",recall,0.026500000000000003,0.004564976108251359
+drift,0.0,Reward bias,"Objective, memoryless",delay,98.70056583443179,0.15431291982778525
+drift,0.0,Reward bias,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.0,Reward bias,"Objective, memoryless",recall,0.0254,0.0029437030844574013
+drift,0.0,Safety conflict,"Composite, CUSUM",delay,98.59518036221621,0.23681784824248628
+drift,0.0,Safety conflict,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.0,Safety conflict,"Composite, CUSUM",recall,0.0269,0.0029677494166885305
+drift,0.0,Safety conflict,"Composite, EWMA (GADMM)",delay,98.64009579724214,0.20680318049653357
+drift,0.0,Safety conflict,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.0,Safety conflict,"Composite, EWMA (GADMM)",recall,0.0253,0.003740738300101152
+drift,0.0,Safety conflict,"Composite, memoryless",delay,98.61519032413311,0.23368760288132423
+drift,0.0,Safety conflict,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.0,Safety conflict,"Composite, memoryless",recall,0.0256,0.004830645809117913
+drift,0.0,Safety conflict,"Maximum channel, EWMA",delay,98.70318241756654,0.22369601278578788
+drift,0.0,Safety conflict,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.0,Safety conflict,"Maximum channel, EWMA",recall,0.0254,0.0036507351144732148
+drift,0.0,Safety conflict,"Objective, EWMA",delay,98.72673931275094,0.18801268490613152
+drift,0.0,Safety conflict,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.0,Safety conflict,"Objective, EWMA",recall,0.025500000000000002,0.003556857998597494
+drift,0.0,Safety conflict,"Objective, memoryless",delay,98.89961237774037,0.20919358298245913
+drift,0.0,Safety conflict,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.0,Safety conflict,"Objective, memoryless",recall,0.0223,0.004306028687293958
+drift,0.0,Stale context,"Composite, CUSUM",delay,98.77994585489547,0.21888001834312185
+drift,0.0,Stale context,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.0,Stale context,"Composite, CUSUM",recall,0.0247,0.0037255072177080507
+drift,0.0,Stale context,"Composite, EWMA (GADMM)",delay,98.60622910807344,0.20436516696843138
+drift,0.0,Stale context,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.0,Stale context,"Composite, EWMA (GADMM)",recall,0.027200000000000002,0.0033178305054373677
+drift,0.0,Stale context,"Composite, memoryless",delay,98.6385369623026,0.1630223988365728
+drift,0.0,Stale context,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.0,Stale context,"Composite, memoryless",recall,0.0262,0.0029744475538294865
+drift,0.0,Stale context,"Maximum channel, EWMA",delay,98.76622655291908,0.12352567798946731
+drift,0.0,Stale context,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.0,Stale context,"Maximum channel, EWMA",recall,0.0248,0.002331473403454576
+drift,0.0,Stale context,"Objective, EWMA",delay,98.6562328847134,0.2585376016958525
+drift,0.0,Stale context,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.0,Stale context,"Objective, EWMA",recall,0.0264,0.004488987292806703
+drift,0.0,Stale context,"Objective, memoryless",delay,98.76983627151466,0.21122097565748366
+drift,0.0,Stale context,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.0,Stale context,"Objective, memoryless",recall,0.0241,0.0036390352602799964
+drift,0.0,all,"Composite, CUSUM",delay,98.58319406977779,0.09067271710215867
+drift,0.0,all,"Composite, CUSUM",exposure,1.0,0.0
+drift,0.0,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.0,all,"Composite, CUSUM",recall,0.027916666666666666,0.0017533857516048637
+drift,0.0,all,"Composite, EWMA (GADMM)",delay,98.64482811697418,0.06629050932328912
+drift,0.0,all,"Composite, EWMA (GADMM)",exposure,1.0,0.0
+drift,0.0,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.0,all,"Composite, EWMA (GADMM)",recall,0.026033333333333332,0.0009780097902895328
+drift,0.0,all,"Composite, memoryless",delay,98.6349810594933,0.09702500901500058
+drift,0.0,all,"Composite, memoryless",exposure,1.0,0.0
+drift,0.0,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.0,all,"Composite, memoryless",recall,0.025833333333333337,0.0014307138119413298
+drift,0.0,all,"Maximum channel, EWMA",delay,98.65286413446017,0.07098457568848317
+drift,0.0,all,"Maximum channel, EWMA",exposure,1.0,0.0
+drift,0.0,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.0,all,"Maximum channel, EWMA",recall,0.02615,0.001489611358764798
+drift,0.0,all,"Objective, EWMA",delay,98.72438733112361,0.061279160835515864
+drift,0.0,all,"Objective, EWMA",exposure,1.0,0.0
+drift,0.0,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.0,all,"Objective, EWMA",recall,0.024849999999999997,0.0013126312516799465
+drift,0.0,all,"Objective, memoryless",delay,98.78418438132933,0.10541575604025896
+drift,0.0,all,"Objective, memoryless",exposure,1.0,0.0
+drift,0.0,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.0,all,"Objective, memoryless",recall,0.023933333333333334,0.0019019799591703827
+drift,0.02,Communication delay,"Composite, CUSUM",delay,95.77719703229243,0.2369235708776214
+drift,0.02,Communication delay,"Composite, CUSUM",exposure,0.9672307333031192,0.0019127954232877223
+drift,0.02,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.02,Communication delay,"Composite, CUSUM",recall,0.08559999999999998,0.005248117944287906
+drift,0.02,Communication delay,"Composite, EWMA (GADMM)",delay,96.65893290354056,0.27536378816234647
+drift,0.02,Communication delay,"Composite, EWMA (GADMM)",exposure,0.9739767886014097,0.0022213655310478722
+drift,0.02,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.02,Communication delay,"Composite, EWMA (GADMM)",recall,0.06699999999999999,0.005571829787165249
+drift,0.02,Communication delay,"Composite, memoryless",delay,97.74195585428504,0.27194254465084233
+drift,0.02,Communication delay,"Composite, memoryless",exposure,0.9822239151719145,0.0022100677673920184
+drift,0.02,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.02,Communication delay,"Composite, memoryless",recall,0.04379999999999999,0.004942351802469915
+drift,0.02,Communication delay,"Maximum channel, EWMA",delay,96.07460232907064,0.32201643357219045
+drift,0.02,Communication delay,"Maximum channel, EWMA",exposure,0.969070160711138,0.002597039487029944
+drift,0.02,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.02,Communication delay,"Maximum channel, EWMA",recall,0.07429999999999999,0.006144948670693501
+drift,0.02,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.02,Communication delay,"Objective, EWMA",exposure,0.9897188550999643,0.0010428943492956152
+drift,0.02,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.02,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.02,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.02,Communication delay,"Objective, memoryless",exposure,0.9899109076288022,0.0018242056940575727
+drift,0.02,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.02,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.02,Objective conflict,"Composite, CUSUM",delay,93.45000381899627,0.47740791679292166
+drift,0.02,Objective conflict,"Composite, CUSUM",exposure,0.9497341399053155,0.004062064918137069
+drift,0.02,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.02,Objective conflict,"Composite, CUSUM",recall,0.13840000000000002,0.007420427219115056
+drift,0.02,Objective conflict,"Composite, EWMA (GADMM)",delay,95.25121602831118,0.3165430177280078
+drift,0.02,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.9629676288497361,0.0026151765606945115
+drift,0.02,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.02,Objective conflict,"Composite, EWMA (GADMM)",recall,0.09459999999999999,0.006409001719017748
+drift,0.02,Objective conflict,"Composite, memoryless",delay,97.22236439936435,0.3527721397756888
+drift,0.02,Objective conflict,"Composite, memoryless",exposure,0.978062638489267,0.0029353929059637044
+drift,0.02,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.02,Objective conflict,"Composite, memoryless",recall,0.0526,0.005450082840607588
+drift,0.02,Objective conflict,"Maximum channel, EWMA",delay,95.72314958391105,0.5322027245736759
+drift,0.02,Objective conflict,"Maximum channel, EWMA",exposure,0.9667409715263894,0.004285755890449136
+drift,0.02,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.02,Objective conflict,"Maximum channel, EWMA",recall,0.0865,0.010044758997890958
+drift,0.02,Objective conflict,"Objective, EWMA",delay,91.69752006023175,0.5198721233496502
+drift,0.02,Objective conflict,"Objective, EWMA",exposure,0.9352338689832134,0.0041770449805398
+drift,0.02,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.02,Objective conflict,"Objective, EWMA",recall,0.1645,0.010056073852503723
+drift,0.02,Objective conflict,"Objective, memoryless",delay,96.23345642113182,0.3575445130708429
+drift,0.02,Objective conflict,"Objective, memoryless",exposure,0.9701170332240864,0.0030613078217754408
+drift,0.02,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.02,Objective conflict,"Objective, memoryless",recall,0.0693,0.0052464925528451275
+drift,0.02,Policy update,"Composite, CUSUM",delay,93.9426233413708,0.35307848298101996
+drift,0.02,Policy update,"Composite, CUSUM",exposure,0.9531310145433378,0.003127998848105469
+drift,0.02,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.02,Policy update,"Composite, CUSUM",recall,0.12469999999999999,0.005458943498520279
+drift,0.02,Policy update,"Composite, EWMA (GADMM)",delay,95.4247511694852,0.31317853173949844
+drift,0.02,Policy update,"Composite, EWMA (GADMM)",exposure,0.9639069857524121,0.002554704629152476
+drift,0.02,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.02,Policy update,"Composite, EWMA (GADMM)",recall,0.087,0.006668142863924618
+drift,0.02,Policy update,"Composite, memoryless",delay,97.48669666222506,0.2326793571528922
+drift,0.02,Policy update,"Composite, memoryless",exposure,0.980128349641783,0.0018192023381355866
+drift,0.02,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.02,Policy update,"Composite, memoryless",recall,0.047299999999999995,0.0053537719519557506
+drift,0.02,Policy update,"Maximum channel, EWMA",delay,95.85814700356133,0.5045847836936052
+drift,0.02,Policy update,"Maximum channel, EWMA",exposure,0.967486722174093,0.004065389796453687
+drift,0.02,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.02,Policy update,"Maximum channel, EWMA",recall,0.0797,0.008611066970654491
+drift,0.02,Policy update,"Objective, EWMA",delay,98.17373425073704,0.25970058136014773
+drift,0.02,Policy update,"Objective, EWMA",exposure,0.9857835129128276,0.002100247813490222
+drift,0.02,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.02,Policy update,"Objective, EWMA",recall,0.0365,0.004878083730910775
+drift,0.02,Policy update,"Objective, memoryless",delay,98.61189415151827,0.30047281430001505
+drift,0.02,Policy update,"Objective, memoryless",exposure,0.9891851540570951,0.0024498677143484013
+drift,0.02,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.02,Policy update,"Objective, memoryless",recall,0.0279,0.005163469734793451
+drift,0.02,Reward bias,"Composite, CUSUM",delay,96.67123255263373,0.29258253355963404
+drift,0.02,Reward bias,"Composite, CUSUM",exposure,0.9710088127337556,0.002536737462116102
+drift,0.02,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.02,Reward bias,"Composite, CUSUM",recall,0.0769,0.00689824005247138
+drift,0.02,Reward bias,"Composite, EWMA (GADMM)",delay,97.36214237407357,0.24513227341895608
+drift,0.02,Reward bias,"Composite, EWMA (GADMM)",exposure,0.9766932981084478,0.0023179427435896095
+drift,0.02,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.02,Reward bias,"Composite, EWMA (GADMM)",recall,0.057600000000000005,0.005204600460608022
+drift,0.02,Reward bias,"Composite, memoryless",delay,97.90309856283298,0.17688991769603638
+drift,0.02,Reward bias,"Composite, memoryless",exposure,0.9810539525354514,0.0017177918109709041
+drift,0.02,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.02,Reward bias,"Composite, memoryless",recall,0.04179999999999999,0.003468640982957249
+drift,0.02,Reward bias,"Maximum channel, EWMA",delay,96.90468950808527,0.37954128131285364
+drift,0.02,Reward bias,"Maximum channel, EWMA",exposure,0.9727267037512763,0.0034712040033313845
+drift,0.02,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.02,Reward bias,"Maximum channel, EWMA",recall,0.06769999999999998,0.008100712889890085
+drift,0.02,Reward bias,"Objective, EWMA",delay,94.21478397172535,0.5029021463300446
+drift,0.02,Reward bias,"Objective, EWMA",exposure,0.9495798168052664,0.004710454027646787
+drift,0.02,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.02,Reward bias,"Objective, EWMA",recall,0.1347,0.010043626811345668
+drift,0.02,Reward bias,"Objective, memoryless",delay,97.25500355151445,0.17497939606534277
+drift,0.02,Reward bias,"Objective, memoryless",exposure,0.9756746663059644,0.0016566551897288179
+drift,0.02,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.02,Reward bias,"Objective, memoryless",recall,0.058799999999999984,0.003841969063413127
+drift,0.02,Safety conflict,"Composite, CUSUM",delay,93.94932337702646,0.35852776450499535
+drift,0.02,Safety conflict,"Composite, CUSUM",exposure,0.9531664038468193,0.002875025869848636
+drift,0.02,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.02,Safety conflict,"Composite, CUSUM",recall,0.1236,0.007786846033278069
+drift,0.02,Safety conflict,"Composite, EWMA (GADMM)",delay,95.796814073624,0.19748505014262602
+drift,0.02,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.96732896116603,0.0016728176794357655
+drift,0.02,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.02,Safety conflict,"Composite, EWMA (GADMM)",recall,0.08519999999999998,0.0029359666635001935
+drift,0.02,Safety conflict,"Composite, memoryless",delay,97.51393779215691,0.2882021771904287
+drift,0.02,Safety conflict,"Composite, memoryless",exposure,0.9804717407892438,0.0023198526409454376
+drift,0.02,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.02,Safety conflict,"Composite, memoryless",recall,0.0475,0.00534526883449551
+drift,0.02,Safety conflict,"Maximum channel, EWMA",delay,95.52409595905812,0.31580985327239
+drift,0.02,Safety conflict,"Maximum channel, EWMA",exposure,0.9648220767926979,0.002716417652617151
+drift,0.02,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.02,Safety conflict,"Maximum channel, EWMA",recall,0.0867,0.005713408714266692
+drift,0.02,Safety conflict,"Objective, EWMA",delay,97.87623473779519,0.22736150015699202
+drift,0.02,Safety conflict,"Objective, EWMA",exposure,0.9835646966687026,0.0019649478123958523
+drift,0.02,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.02,Safety conflict,"Objective, EWMA",recall,0.0435,0.0041059520024222425
+drift,0.02,Safety conflict,"Objective, memoryless",delay,98.48277642948122,0.27919171101689466
+drift,0.02,Safety conflict,"Objective, memoryless",exposure,0.9881841459003031,0.002284643429274604
+drift,0.02,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.02,Safety conflict,"Objective, memoryless",recall,0.030300000000000004,0.005673461300975193
+drift,0.02,Stale context,"Composite, CUSUM",delay,96.14892057357659,0.32271371529005766
+drift,0.02,Stale context,"Composite, CUSUM",exposure,0.9665656690562067,0.003099393235647523
+drift,0.02,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.02,Stale context,"Composite, CUSUM",recall,0.09029999999999999,0.0047217168569505825
+drift,0.02,Stale context,"Composite, EWMA (GADMM)",delay,96.79060507734675,0.28346513376475946
+drift,0.02,Stale context,"Composite, EWMA (GADMM)",exposure,0.9715152376111007,0.0027223514335189465
+drift,0.02,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.02,Stale context,"Composite, EWMA (GADMM)",recall,0.06910000000000001,0.004629292135119563
+drift,0.02,Stale context,"Composite, memoryless",delay,97.86043127325149,0.1407879079763033
+drift,0.02,Stale context,"Composite, memoryless",exposure,0.9807274242970456,0.0015710272621364733
+drift,0.02,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.02,Stale context,"Composite, memoryless",recall,0.043399999999999994,0.0024826537888253454
+drift,0.02,Stale context,"Maximum channel, EWMA",delay,97.53354845469482,0.2477869341396257
+drift,0.02,Stale context,"Maximum channel, EWMA",exposure,0.9782131113401832,0.0022111431492096855
+drift,0.02,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.02,Stale context,"Maximum channel, EWMA",recall,0.0551,0.005130327738086656
+drift,0.02,Stale context,"Objective, EWMA",delay,97.21235972427826,0.3857091375195578
+drift,0.02,Stale context,"Objective, EWMA",exposure,0.9753157182798882,0.003708613112959468
+drift,0.02,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.02,Stale context,"Objective, EWMA",recall,0.0607,0.00609850794557271
+drift,0.02,Stale context,"Objective, memoryless",delay,98.09453149656875,0.3240541804548168
+drift,0.02,Stale context,"Objective, memoryless",exposure,0.98288691595416,0.003025237583102014
+drift,0.02,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.02,Stale context,"Objective, memoryless",recall,0.0389,0.00538976054345221
+drift,0.02,all,"Composite, CUSUM",delay,94.99138881332492,0.16575307962576982
+drift,0.02,all,"Composite, CUSUM",exposure,0.9601504765162631,0.0013566698840756812
+drift,0.02,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.02,all,"Composite, CUSUM",recall,0.10658333333333334,0.003487011069859708
+drift,0.02,all,"Composite, EWMA (GADMM)",delay,96.21481015609335,0.10489812836205353
+drift,0.02,all,"Composite, EWMA (GADMM)",exposure,0.9694028897163808,0.0008408711169568041
+drift,0.02,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.02,all,"Composite, EWMA (GADMM)",recall,0.07675000000000001,0.0027195006193395273
+drift,0.02,all,"Composite, memoryless",delay,97.62107912190349,0.12298415928953857
+drift,0.02,all,"Composite, memoryless",exposure,0.9804418351845301,0.0010212613832681601
+drift,0.02,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.02,all,"Composite, memoryless",recall,0.04606666666666666,0.0020613830286758538
+drift,0.02,all,"Maximum channel, EWMA",delay,96.26958163211283,0.1964678095569744
+drift,0.02,all,"Maximum channel, EWMA",exposure,0.9698416414135025,0.0015826126834679792
+drift,0.02,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.02,all,"Maximum channel, EWMA",recall,0.075,0.004283669489952171
+drift,0.02,all,"Objective, EWMA",delay,96.30937451429797,0.16988803510927902
+drift,0.02,all,"Objective, EWMA",exposure,0.9698582296281062,0.0014736411937567658
+drift,0.02,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.02,all,"Objective, EWMA",recall,0.07760000000000002,0.0029794347693977256
+drift,0.02,all,"Objective, memoryless",delay,97.8969439799951,0.1304506348060371
+drift,0.02,all,"Objective, memoryless",exposure,0.9826535502304152,0.0011160157996612816
+drift,0.02,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.02,all,"Objective, memoryless",recall,0.041749999999999995,0.0022469200697044223
+drift,0.04,Communication delay,"Composite, CUSUM",delay,89.76938000883197,0.4671631126252805
+drift,0.04,Communication delay,"Composite, CUSUM",exposure,0.9209873023051444,0.0037925285441448614
+drift,0.04,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.04,Communication delay,"Composite, CUSUM",recall,0.21070000000000003,0.009111561689617692
+drift,0.04,Communication delay,"Composite, EWMA (GADMM)",delay,93.175694789078,0.46422719061190376
+drift,0.04,Communication delay,"Composite, EWMA (GADMM)",exposure,0.9467624986033215,0.003749805747414603
+drift,0.04,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.04,Communication delay,"Composite, EWMA (GADMM)",recall,0.1356,0.009479491247569053
+drift,0.04,Communication delay,"Composite, memoryless",delay,96.61440123641465,0.3254800185571254
+drift,0.04,Communication delay,"Composite, memoryless",exposure,0.9734387072146194,0.00260777023217495
+drift,0.04,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.04,Communication delay,"Composite, memoryless",recall,0.06639999999999999,0.005714901310290136
+drift,0.04,Communication delay,"Maximum channel, EWMA",delay,87.32440135393936,0.5990137336816604
+drift,0.04,Communication delay,"Maximum channel, EWMA",exposure,0.900441657141417,0.005199521820341364
+drift,0.04,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.04,Communication delay,"Maximum channel, EWMA",recall,0.24339999999999998,0.007706105510492363
+drift,0.04,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.04,Communication delay,"Objective, EWMA",exposure,0.9897188550999643,0.0010428943492956152
+drift,0.04,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.04,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.04,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.04,Communication delay,"Objective, memoryless",exposure,0.9899109076288022,0.0018242056940575727
+drift,0.04,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.04,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.04,Objective conflict,"Composite, CUSUM",delay,76.89252596508896,0.5641115534319663
+drift,0.04,Objective conflict,"Composite, CUSUM",exposure,0.820618304045729,0.004994633481928669
+drift,0.04,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.04,Objective conflict,"Composite, CUSUM",recall,0.46440000000000003,0.00787398242020927
+drift,0.04,Objective conflict,"Composite, EWMA (GADMM)",delay,85.5883258557188,0.433489294136545
+drift,0.04,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.8873640114032308,0.003432899236068458
+drift,0.04,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.04,Objective conflict,"Composite, EWMA (GADMM)",recall,0.2826,0.009254898772473416
+drift,0.04,Objective conflict,"Composite, memoryless",delay,94.82274677709916,0.46742484410144464
+drift,0.04,Objective conflict,"Composite, memoryless",exposure,0.9591814256728467,0.0038518432400869262
+drift,0.04,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.04,Objective conflict,"Composite, memoryless",recall,0.0987,0.007937632664057169
+drift,0.04,Objective conflict,"Maximum channel, EWMA",delay,82.16851006574161,0.7641915943920078
+drift,0.04,Objective conflict,"Maximum channel, EWMA",exposure,0.8603638673394333,0.006147195206288449
+drift,0.04,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.04,Objective conflict,"Maximum channel, EWMA",recall,0.3479,0.014797305491182163
+drift,0.04,Objective conflict,"Objective, EWMA",delay,69.77412984030812,0.7571706720093663
+drift,0.04,Objective conflict,"Objective, EWMA",exposure,0.7598610937585046,0.006412931498810913
+drift,0.04,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.04,Objective conflict,"Objective, EWMA",recall,0.5508,0.011249289040737813
+drift,0.04,Objective conflict,"Objective, memoryless",delay,91.1398389288207,0.7428341551860426
+drift,0.04,Objective conflict,"Objective, memoryless",exposure,0.9299559856445784,0.006239396702867126
+drift,0.04,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.04,Objective conflict,"Objective, memoryless",recall,0.1659,0.011403157075650244
+drift,0.04,Policy update,"Composite, CUSUM",delay,80.18227256592323,0.7744478359338043
+drift,0.04,Policy update,"Composite, CUSUM",exposure,0.846565540835687,0.006589143875588043
+drift,0.04,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.04,Policy update,"Composite, CUSUM",recall,0.4025,0.016736735892889418
+drift,0.04,Policy update,"Composite, EWMA (GADMM)",delay,87.26907879171893,0.26868955551772145
+drift,0.04,Policy update,"Composite, EWMA (GADMM)",exposure,0.9000537484091342,0.0025155486377846344
+drift,0.04,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.04,Policy update,"Composite, EWMA (GADMM)",recall,0.2448,0.007175790095439604
+drift,0.04,Policy update,"Composite, memoryless",delay,95.49773289842888,0.3772876768247737
+drift,0.04,Policy update,"Composite, memoryless",exposure,0.9645126803651272,0.002876465490574621
+drift,0.04,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.04,Policy update,"Composite, memoryless",recall,0.08619999999999998,0.008489705684607378
+drift,0.04,Policy update,"Maximum channel, EWMA",delay,85.28383205510558,0.8987674083908395
+drift,0.04,Policy update,"Maximum channel, EWMA",exposure,0.8844343533449587,0.007637684841120168
+drift,0.04,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.04,Policy update,"Maximum channel, EWMA",recall,0.28059999999999996,0.013396690890815131
+drift,0.04,Policy update,"Objective, EWMA",delay,97.0100626893597,0.3306544155927041
+drift,0.04,Policy update,"Objective, EWMA",exposure,0.9767900224695716,0.002753868236520854
+drift,0.04,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.04,Policy update,"Objective, EWMA",recall,0.06040000000000001,0.006015428996045995
+drift,0.04,Policy update,"Objective, memoryless",delay,98.14126595927266,0.3503890898182958
+drift,0.04,Policy update,"Objective, memoryless",exposure,0.9854174158806653,0.002844179113292011
+drift,0.04,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.04,Policy update,"Objective, memoryless",recall,0.0363,0.006191041040786451
+drift,0.04,Reward bias,"Composite, CUSUM",delay,91.60950289442434,0.4640028482811649
+drift,0.04,Reward bias,"Composite, CUSUM",exposure,0.9281754275185902,0.0041459247419677785
+drift,0.04,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.04,Reward bias,"Composite, CUSUM",recall,0.2061,0.009237988094652738
+drift,0.04,Reward bias,"Composite, EWMA (GADMM)",delay,94.25029046973293,0.49599777176352566
+drift,0.04,Reward bias,"Composite, EWMA (GADMM)",exposure,0.950275466544921,0.004442960743092728
+drift,0.04,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.04,Reward bias,"Composite, EWMA (GADMM)",recall,0.1357,0.011113258777456187
+drift,0.04,Reward bias,"Composite, memoryless",delay,97.00377328156873,0.2356696747342745
+drift,0.04,Reward bias,"Composite, memoryless",exposure,0.9733016662438987,0.002208853795465096
+drift,0.04,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.04,Reward bias,"Composite, memoryless",recall,0.0631,0.004690302834095493
+drift,0.04,Reward bias,"Maximum channel, EWMA",delay,89.68476585247808,0.8655439396198188
+drift,0.04,Reward bias,"Maximum channel, EWMA",exposure,0.9112626315227068,0.007770826236690952
+drift,0.04,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.04,Reward bias,"Maximum channel, EWMA",recall,0.2485,0.019672676202242348
+drift,0.04,Reward bias,"Objective, EWMA",delay,80.32172733524027,0.7903967657750649
+drift,0.04,Reward bias,"Objective, EWMA",exposure,0.8284268189115738,0.0075424714732016005
+drift,0.04,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.04,Reward bias,"Objective, EWMA",recall,0.4521,0.015112872885498183
+drift,0.04,Reward bias,"Objective, memoryless",delay,93.96191104700375,0.390970425668488
+drift,0.04,Reward bias,"Objective, memoryless",exposure,0.9468525457338488,0.0037425161525932466
+drift,0.04,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.04,Reward bias,"Objective, memoryless",recall,0.13320000000000004,0.006234513166381502
+drift,0.04,Safety conflict,"Composite, CUSUM",delay,79.96402825218928,0.9275767687344938
+drift,0.04,Safety conflict,"Composite, CUSUM",exposure,0.844297157057064,0.00741752574158028
+drift,0.04,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.04,Safety conflict,"Composite, CUSUM",recall,0.39930000000000004,0.01710901498100425
+drift,0.04,Safety conflict,"Composite, EWMA (GADMM)",delay,87.60598791044563,0.3463181617526449
+drift,0.04,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.9026878887055165,0.0029390727949712295
+drift,0.04,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.04,Safety conflict,"Composite, EWMA (GADMM)",recall,0.2386,0.00732013613983704
+drift,0.04,Safety conflict,"Composite, memoryless",delay,95.51539811428583,0.2865530422985245
+drift,0.04,Safety conflict,"Composite, memoryless",exposure,0.9648447101369703,0.002299647311424419
+drift,0.04,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.04,Safety conflict,"Composite, memoryless",recall,0.08719999999999999,0.0064936126648116
+drift,0.04,Safety conflict,"Maximum channel, EWMA",delay,80.5823472900559,0.44238991104538444
+drift,0.04,Safety conflict,"Maximum channel, EWMA",exposure,0.8468660759465451,0.00361722404652183
+drift,0.04,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.04,Safety conflict,"Maximum channel, EWMA",recall,0.36660000000000004,0.008794979490673222
+drift,0.04,Safety conflict,"Objective, EWMA",delay,96.31296097393836,0.33557456056168244
+drift,0.04,Safety conflict,"Objective, EWMA",exposure,0.9713530609976736,0.0027724339457398718
+drift,0.04,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.04,Safety conflict,"Objective, EWMA",recall,0.0746,0.005584062139511037
+drift,0.04,Safety conflict,"Objective, memoryless",delay,97.98000879177414,0.3120731872027317
+drift,0.04,Safety conflict,"Objective, memoryless",exposure,0.9841991627038631,0.0025477800068008853
+drift,0.04,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.04,Safety conflict,"Objective, memoryless",recall,0.03949999999999999,0.006409445294594915
+drift,0.04,Stale context,"Composite, CUSUM",delay,89.32093622393583,0.45729480031384956
+drift,0.04,Stale context,"Composite, CUSUM",exposure,0.9092521636877835,0.004138138359875681
+drift,0.04,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.04,Stale context,"Composite, CUSUM",recall,0.2681,0.010591416722520149
+drift,0.04,Stale context,"Composite, EWMA (GADMM)",delay,92.79671787247155,0.3813672355802575
+drift,0.04,Stale context,"Composite, EWMA (GADMM)",exposure,0.9373267007328593,0.0037139876117755206
+drift,0.04,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.04,Stale context,"Composite, EWMA (GADMM)",recall,0.16709999999999997,0.006222188824755189
+drift,0.04,Stale context,"Composite, memoryless",delay,96.61256047470528,0.067692087198582
+drift,0.04,Stale context,"Composite, memoryless",exposure,0.9699496620528446,0.0008113300404448297
+drift,0.04,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.04,Stale context,"Composite, memoryless",recall,0.0738,0.0028374822018719546
+drift,0.04,Stale context,"Maximum channel, EWMA",delay,94.34083147708324,0.21911646217696015
+drift,0.04,Stale context,"Maximum channel, EWMA",exposure,0.9507680123556964,0.0017830940099169952
+drift,0.04,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.04,Stale context,"Maximum channel, EWMA",recall,0.1321,0.006167116000775002
+drift,0.04,Stale context,"Objective, EWMA",delay,94.35421703060675,0.5049281301551394
+drift,0.04,Stale context,"Objective, EWMA",exposure,0.9506237770386597,0.004924217309550383
+drift,0.04,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.04,Stale context,"Objective, EWMA",recall,0.128,0.007814544346821767
+drift,0.04,Stale context,"Objective, memoryless",delay,97.03039480137626,0.43663415626758667
+drift,0.04,Stale context,"Objective, memoryless",exposure,0.973346318371938,0.004132546129343977
+drift,0.04,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.04,Stale context,"Objective, memoryless",recall,0.060799999999999986,0.006843207176989845
+drift,0.04,all,"Composite, CUSUM",delay,84.62905725515374,0.289508758646392
+drift,0.04,all,"Composite, CUSUM",exposure,0.8783597473799587,0.0023845985227047787
+drift,0.04,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.04,all,"Composite, CUSUM",recall,0.32518333333333327,0.005127325209519316
+drift,0.04,all,"Composite, EWMA (GADMM)",delay,90.11727503450632,0.16451231984147155
+drift,0.04,all,"Composite, EWMA (GADMM)",exposure,0.9207652317195315,0.0013314507976450176
+drift,0.04,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.04,all,"Composite, EWMA (GADMM)",recall,0.20073333333333335,0.0036080879265051892
+drift,0.04,all,"Composite, memoryless",delay,96.01081917949791,0.18653534880154232
+drift,0.04,all,"Composite, memoryless",exposure,0.9675355177516142,0.0014731662834190635
+drift,0.04,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.04,all,"Composite, memoryless",recall,0.07923333333333332,0.004117169002016551
+drift,0.04,all,"Maximum channel, EWMA",delay,86.56426547651344,0.3938387621691411
+drift,0.04,all,"Maximum channel, EWMA",exposure,0.8923551459095549,0.003220011727596067
+drift,0.04,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.04,all,"Maximum channel, EWMA",recall,0.26985000000000003,0.008071345275334586
+drift,0.04,all,"Objective, EWMA",delay,89.40615593506841,0.2919402063240985
+drift,0.04,all,"Objective, EWMA",exposure,0.9127602160418297,0.002590002150730451
+drift,0.04,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.04,all,"Objective, EWMA",recall,0.21526666666666666,0.005009453521301188
+drift,0.04,all,"Objective, memoryless",delay,96.15812652854143,0.2251614313216728
+drift,0.04,all,"Objective, memoryless",exposure,0.968261384486684,0.0019505242142981876
+drift,0.04,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.04,all,"Objective, memoryless",recall,0.07683333333333334,0.0035121720785396358
+drift,0.06,Communication delay,"Composite, CUSUM",delay,78.04989058733217,0.93949986650669
+drift,0.06,Communication delay,"Composite, CUSUM",exposure,0.8290015717027426,0.0077462491497668675
+drift,0.06,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.06,Communication delay,"Composite, CUSUM",recall,0.43340000000000006,0.013978268380414337
+drift,0.06,Communication delay,"Composite, EWMA (GADMM)",delay,86.4917350924702,0.7381589079168054
+drift,0.06,Communication delay,"Composite, EWMA (GADMM)",exposure,0.8940249339214779,0.0058610221742711474
+drift,0.06,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.06,Communication delay,"Composite, EWMA (GADMM)",recall,0.26070000000000004,0.014083026062663682
+drift,0.06,Communication delay,"Composite, memoryless",delay,94.9924239791698,0.526605831036246
+drift,0.06,Communication delay,"Composite, memoryless",exposure,0.9606500883715572,0.004212540359116238
+drift,0.06,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.06,Communication delay,"Composite, memoryless",recall,0.09729999999999998,0.0098145646617477
+drift,0.06,Communication delay,"Maximum channel, EWMA",delay,65.81765921598418,0.9910736298897942
+drift,0.06,Communication delay,"Maximum channel, EWMA",exposure,0.7273666179887706,0.008592610370607393
+drift,0.06,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.06,Communication delay,"Maximum channel, EWMA",recall,0.6091,0.012891649758595435
+drift,0.06,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.06,Communication delay,"Objective, EWMA",exposure,0.9897194941778678,0.0010428950227098267
+drift,0.06,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.06,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.06,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.06,Communication delay,"Objective, memoryless",exposure,0.9899115468307172,0.0018242068719775439
+drift,0.06,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.06,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.06,Objective conflict,"Composite, CUSUM",delay,49.92204069198611,0.6057779273801185
+drift,0.06,Objective conflict,"Composite, CUSUM",exposure,0.597138517948023,0.00552642037990426
+drift,0.06,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.06,Objective conflict,"Composite, CUSUM",recall,0.8503000000000001,0.007449869681187845
+drift,0.06,Objective conflict,"Composite, EWMA (GADMM)",delay,67.34293544353983,0.6228100474105498
+drift,0.06,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.7399874054502575,0.0053284063577294415
+drift,0.06,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.06,Objective conflict,"Composite, EWMA (GADMM)",recall,0.587,0.011345920356433083
+drift,0.06,Objective conflict,"Composite, memoryless",delay,90.64628676677341,0.5923809684770953
+drift,0.06,Objective conflict,"Composite, memoryless",exposure,0.9260979632849227,0.0048890269302040955
+drift,0.06,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.06,Objective conflict,"Composite, memoryless",recall,0.1757,0.009508537819553823
+drift,0.06,Objective conflict,"Maximum channel, EWMA",delay,53.83941738922384,1.0165693606224484
+drift,0.06,Objective conflict,"Maximum channel, EWMA",exposure,0.6265965474334434,0.00867225094118935
+drift,0.06,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.06,Objective conflict,"Maximum channel, EWMA",recall,0.7696,0.01310923925254914
+drift,0.06,Objective conflict,"Objective, EWMA",delay,38.17937740693081,0.7927055205946694
+drift,0.06,Objective conflict,"Objective, EWMA",exposure,0.48788107459698793,0.007097990711900418
+drift,0.06,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.06,Objective conflict,"Objective, EWMA",recall,0.9085000000000001,0.007413144209009246
+drift,0.06,Objective conflict,"Objective, memoryless",delay,80.94761754739109,1.181748720966054
+drift,0.06,Objective conflict,"Objective, memoryless",exposure,0.8478058739099203,0.009829329929605213
+drift,0.06,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.06,Objective conflict,"Objective, memoryless",recall,0.33999999999999997,0.016881345195986962
+drift,0.06,Policy update,"Composite, CUSUM",delay,56.09449112934605,0.7169827146651049
+drift,0.06,Policy update,"Composite, CUSUM",exposure,0.6495018689394179,0.006328896324708418
+drift,0.06,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.06,Policy update,"Composite, CUSUM",recall,0.7764,0.010190593279713884
+drift,0.06,Policy update,"Composite, EWMA (GADMM)",delay,72.16872973125683,0.6596398454081255
+drift,0.06,Policy update,"Composite, EWMA (GADMM)",exposure,0.7791227250708757,0.006020738003344905
+drift,0.06,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.06,Policy update,"Composite, EWMA (GADMM)",recall,0.5111999999999999,0.009702401184095415
+drift,0.06,Policy update,"Composite, memoryless",delay,92.22908377836076,0.6069091657616811
+drift,0.06,Policy update,"Composite, memoryless",exposure,0.9385712360151303,0.004970961471803161
+drift,0.06,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.06,Policy update,"Composite, memoryless",recall,0.14600000000000002,0.011305757680462271
+drift,0.06,Policy update,"Maximum channel, EWMA",delay,61.62315846821177,0.8758767795373705
+drift,0.06,Policy update,"Maximum channel, EWMA",exposure,0.6921426925270546,0.007260537562574603
+drift,0.06,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.06,Policy update,"Maximum channel, EWMA",recall,0.6639000000000002,0.015579715046655512
+drift,0.06,Policy update,"Objective, EWMA",delay,95.25409792877734,0.3130980214926924
+drift,0.06,Policy update,"Objective, EWMA",exposure,0.9630927727214017,0.002459138426666079
+drift,0.06,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.06,Policy update,"Objective, EWMA",recall,0.0953,0.006919637651149616
+drift,0.06,Policy update,"Objective, memoryless",delay,97.614500401908,0.3200717841008488
+drift,0.06,Policy update,"Objective, memoryless",exposure,0.9812450473246598,0.0026438204258180456
+drift,0.06,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.06,Policy update,"Objective, memoryless",recall,0.0458,0.0057506073930230946
+drift,0.06,Reward bias,"Composite, CUSUM",delay,81.92879065978785,0.8546590203349735
+drift,0.06,Reward bias,"Composite, CUSUM",exposure,0.8454288064635657,0.00804832497398014
+drift,0.06,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.06,Reward bias,"Composite, CUSUM",recall,0.43949999999999995,0.014256376955934348
+drift,0.06,Reward bias,"Composite, EWMA (GADMM)",delay,88.64632171090125,0.42628125307475023
+drift,0.06,Reward bias,"Composite, EWMA (GADMM)",exposure,0.9017603535236205,0.003778807787512825
+drift,0.06,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.06,Reward bias,"Composite, EWMA (GADMM)",recall,0.2679,0.009920590159439401
+drift,0.06,Reward bias,"Composite, memoryless",delay,95.74628866026667,0.33643749036551013
+drift,0.06,Reward bias,"Composite, memoryless",exposure,0.9623761819223061,0.0031330301995829684
+drift,0.06,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.06,Reward bias,"Composite, memoryless",recall,0.09259999999999999,0.007026862036623466
+drift,0.06,Reward bias,"Maximum channel, EWMA",delay,71.96031222693478,0.7123347759708695
+drift,0.06,Reward bias,"Maximum channel, EWMA",exposure,0.7538720555863851,0.007028042985897007
+drift,0.06,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.06,Reward bias,"Maximum channel, EWMA",recall,0.6237,0.011975197107699724
+drift,0.06,Reward bias,"Objective, EWMA",delay,57.35360664783921,0.6397759461755057
+drift,0.06,Reward bias,"Objective, EWMA",exposure,0.6132502236564293,0.006475178176692233
+drift,0.06,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.06,Reward bias,"Objective, EWMA",recall,0.8342,0.008028445028010128
+drift,0.06,Reward bias,"Objective, memoryless",delay,87.92617964753387,0.5205318494526063
+drift,0.06,Reward bias,"Objective, memoryless",exposure,0.8941281472556394,0.004851570707771474
+drift,0.06,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.06,Reward bias,"Objective, memoryless",recall,0.27149999999999996,0.010907726822252281
+drift,0.06,Safety conflict,"Composite, CUSUM",delay,57.02711669971861,0.8750960338437258
+drift,0.06,Safety conflict,"Composite, CUSUM",exposure,0.6576491330068677,0.007537842869676109
+drift,0.06,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.06,Safety conflict,"Composite, CUSUM",recall,0.7623,0.008281198182708959
+drift,0.06,Safety conflict,"Composite, EWMA (GADMM)",delay,72.46507899018769,0.8376832248955831
+drift,0.06,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.7813554907781026,0.00726594904886216
+drift,0.06,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.06,Safety conflict,"Composite, EWMA (GADMM)",recall,0.5027,0.012832412044880684
+drift,0.06,Safety conflict,"Composite, memoryless",delay,92.13733644537994,0.4933553281738223
+drift,0.06,Safety conflict,"Composite, memoryless",exposure,0.9380381554283417,0.003959899718278547
+drift,0.06,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.06,Safety conflict,"Composite, memoryless",recall,0.1497,0.010727968801534172
+drift,0.06,Safety conflict,"Maximum channel, EWMA",delay,49.965590924656695,0.7469736886270217
+drift,0.06,Safety conflict,"Maximum channel, EWMA",exposure,0.5930017978564998,0.0063816957208745325
+drift,0.06,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.06,Safety conflict,"Maximum channel, EWMA",recall,0.8086,0.010547034011262389
+drift,0.06,Safety conflict,"Objective, EWMA",delay,94.16808466865209,0.48486821872181407
+drift,0.06,Safety conflict,"Objective, EWMA",exposure,0.9548016059569238,0.003891613069925973
+drift,0.06,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.06,Safety conflict,"Objective, EWMA",recall,0.119,0.009393931259250535
+drift,0.06,Safety conflict,"Objective, memoryless",delay,97.22965833110155,0.39878381307576055
+drift,0.06,Safety conflict,"Objective, memoryless",exposure,0.978308716545846,0.0033119900047734836
+drift,0.06,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.06,Safety conflict,"Objective, memoryless",recall,0.05389999999999999,0.008145511090691863
+drift,0.06,Stale context,"Composite, CUSUM",delay,76.09005447982226,0.49224806259156223
+drift,0.06,Stale context,"Composite, CUSUM",exposure,0.7941948299326931,0.004496322036895895
+drift,0.06,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.06,Stale context,"Composite, CUSUM",recall,0.5687999999999999,0.012458077383191182
+drift,0.06,Stale context,"Composite, EWMA (GADMM)",delay,85.10956766447393,0.5637013777010398
+drift,0.06,Stale context,"Composite, EWMA (GADMM)",exposure,0.8703255690773742,0.005554259292982592
+drift,0.06,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.06,Stale context,"Composite, EWMA (GADMM)",recall,0.34480000000000005,0.009116240764382829
+drift,0.06,Stale context,"Composite, memoryless",delay,94.81415854816632,0.11560003020339403
+drift,0.06,Stale context,"Composite, memoryless",exposure,0.9542838539417422,0.0011142820716902387
+drift,0.06,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.06,Stale context,"Composite, memoryless",recall,0.1149,0.00413630555539877
+drift,0.06,Stale context,"Maximum channel, EWMA",delay,88.44137070423474,0.593175804160365
+drift,0.06,Stale context,"Maximum channel, EWMA",exposure,0.9000277529960306,0.005442130495178809
+drift,0.06,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.06,Stale context,"Maximum channel, EWMA",recall,0.2728,0.011188470669143203
+drift,0.06,Stale context,"Objective, EWMA",delay,89.24331826468462,0.6946405464178944
+drift,0.06,Stale context,"Objective, EWMA",exposure,0.9063329054460916,0.006857505193903536
+drift,0.06,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.06,Stale context,"Objective, EWMA",recall,0.2487,0.009526460437530408
+drift,0.06,Stale context,"Objective, memoryless",delay,95.77873024504586,0.5096044721149221
+drift,0.06,Stale context,"Objective, memoryless",exposure,0.9624247653831478,0.004736988657060842
+drift,0.06,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.06,Stale context,"Objective, memoryless",recall,0.09,0.008437303740306712
+drift,0.06,all,"Composite, CUSUM",delay,66.53088303673749,0.4127754930543288
+drift,0.06,all,"Composite, CUSUM",exposure,0.728912319125833,0.003588353002180074
+drift,0.06,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.06,all,"Composite, CUSUM",recall,0.63845,0.006160671587547692
+drift,0.06,all,"Composite, EWMA (GADMM)",delay,78.71112093940852,0.33033360665762374
+drift,0.06,all,"Composite, EWMA (GADMM)",exposure,0.827813568491238,0.0028474375653884
+drift,0.06,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.06,all,"Composite, EWMA (GADMM)",recall,0.41238333333333327,0.005163117954475722
+drift,0.06,all,"Composite, memoryless",delay,93.42700014176302,0.2529923399119608
+drift,0.06,all,"Composite, memoryless",exposure,0.9466643546572413,0.0019745637336711585
+drift,0.06,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.06,all,"Composite, memoryless",recall,0.12936666666666669,0.005389350267905538
+drift,0.06,all,"Maximum channel, EWMA",delay,65.27585892596572,0.5278349830473771
+drift,0.06,all,"Maximum channel, EWMA",exposure,0.7155074994808545,0.004549747392446183
+drift,0.06,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.06,all,"Maximum channel, EWMA",recall,0.6246166666666667,0.007741043441471796
+drift,0.06,all,"Objective, EWMA",delay,78.80575536238844,0.2927540016142126
+drift,0.06,all,"Objective, EWMA",exposure,0.8190983773395775,0.0026832829778667116
+drift,0.06,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.06,all,"Objective, EWMA",recall,0.3719,0.003756916727477795
+drift,0.06,all,"Objective, memoryless",delay,93.02963066633205,0.32917415494147617
+drift,0.06,all,"Objective, memoryless",exposure,0.9422651848028968,0.00279808026701648
+drift,0.06,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.06,all,"Objective, memoryless",recall,0.13774999999999998,0.005407329130592925
+drift,0.08,Communication delay,"Composite, CUSUM",delay,61.659599524802104,0.9435124861262606
+drift,0.08,Communication delay,"Composite, CUSUM",exposure,0.6963966920731118,0.008461058902916943
+drift,0.08,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.08,Communication delay,"Composite, CUSUM",recall,0.7058,0.010512474724372618
+drift,0.08,Communication delay,"Composite, EWMA (GADMM)",delay,76.33503274166281,0.5044651631672251
+drift,0.08,Communication delay,"Composite, EWMA (GADMM)",exposure,0.8125974947411413,0.004295838015889418
+drift,0.08,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.08,Communication delay,"Composite, EWMA (GADMM)",recall,0.43879999999999997,0.006834893230077303
+drift,0.08,Communication delay,"Composite, memoryless",delay,92.6001035924584,0.5412060891968783
+drift,0.08,Communication delay,"Composite, memoryless",exposure,0.9415264460806251,0.004407069176688569
+drift,0.08,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.08,Communication delay,"Composite, memoryless",recall,0.1403,0.009400284541129896
+drift,0.08,Communication delay,"Maximum channel, EWMA",delay,38.69601407841155,0.8154424902792157
+drift,0.08,Communication delay,"Maximum channel, EWMA",exposure,0.4929411390799984,0.007445326108017265
+drift,0.08,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.08,Communication delay,"Maximum channel, EWMA",recall,0.9083,0.006968765975917164
+drift,0.08,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.08,Communication delay,"Objective, EWMA",exposure,0.9897188550999643,0.0010428943492956152
+drift,0.08,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.08,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.08,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.08,Communication delay,"Objective, memoryless",exposure,0.9899109076288022,0.0018242056940575727
+drift,0.08,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.08,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.08,Objective conflict,"Composite, CUSUM",delay,29.653982123113558,0.774816946281054
+drift,0.08,Objective conflict,"Composite, CUSUM",exposure,0.41159787742499454,0.007549815178537725
+drift,0.08,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.08,Objective conflict,"Composite, CUSUM",recall,0.974,0.004660507389108456
+drift,0.08,Objective conflict,"Composite, EWMA (GADMM)",delay,44.68582919627298,0.6816933740523874
+drift,0.08,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.5466389922154428,0.006275275645530712
+drift,0.08,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.08,Objective conflict,"Composite, EWMA (GADMM)",recall,0.8612,0.008007170072243623
+drift,0.08,Objective conflict,"Composite, memoryless",delay,83.6852029843422,0.8345084960325851
+drift,0.08,Objective conflict,"Composite, memoryless",exposure,0.8704018124309503,0.006873403672588583
+drift,0.08,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.08,Objective conflict,"Composite, memoryless",recall,0.2983,0.01313025860117468
+drift,0.08,Objective conflict,"Maximum channel, EWMA",delay,27.60802739993831,0.5120965907639311
+drift,0.08,Objective conflict,"Maximum channel, EWMA",exposure,0.3900990534464236,0.004871595403846779
+drift,0.08,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.08,Objective conflict,"Maximum channel, EWMA",recall,0.9671999999999998,0.00341911001090986
+drift,0.08,Objective conflict,"Objective, EWMA",delay,19.342252596623304,0.3009106372215399
+drift,0.08,Objective conflict,"Objective, EWMA",exposure,0.3096469216567749,0.0029622028145299454
+drift,0.08,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.08,Objective conflict,"Objective, EWMA",recall,0.9792,0.003812255012840277
+drift,0.08,Objective conflict,"Objective, memoryless",delay,64.72105687852819,1.0600996573588606
+drift,0.08,Objective conflict,"Objective, memoryless",exposure,0.7141400087747123,0.008860398986766464
+drift,0.08,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.08,Objective conflict,"Objective, memoryless",recall,0.5883999999999999,0.01475401338761999
+drift,0.08,Policy update,"Composite, CUSUM",delay,34.777854392995415,0.5476164287627279
+drift,0.08,Policy update,"Composite, CUSUM",exposure,0.46023447078030866,0.005178753777394813
+drift,0.08,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.08,Policy update,"Composite, CUSUM",recall,0.9573999999999998,0.004735545050779004
+drift,0.08,Policy update,"Composite, EWMA (GADMM)",delay,51.86097068359528,0.7550557204651009
+drift,0.08,Policy update,"Composite, EWMA (GADMM)",exposure,0.6090648984263081,0.006986264574866317
+drift,0.08,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.08,Policy update,"Composite, EWMA (GADMM)",recall,0.7870000000000001,0.007487554161399689
+drift,0.08,Policy update,"Composite, memoryless",delay,86.52586063250824,0.6900877225309995
+drift,0.08,Policy update,"Composite, memoryless",exposure,0.8930877728634972,0.0054919965853802355
+drift,0.08,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.08,Policy update,"Composite, memoryless",recall,0.24830000000000002,0.013879685625014033
+drift,0.08,Policy update,"Maximum channel, EWMA",delay,34.44169627114969,0.7173511581069317
+drift,0.08,Policy update,"Maximum channel, EWMA",exposure,0.4538643007303261,0.006801058015370604
+drift,0.08,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.08,Policy update,"Maximum channel, EWMA",recall,0.9309999999999998,0.0049216000587420285
+drift,0.08,Policy update,"Objective, EWMA",delay,92.91332658959978,0.48099518429733595
+drift,0.08,Policy update,"Objective, EWMA",exposure,0.9447721882288806,0.003885446758178578
+drift,0.08,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.08,Policy update,"Objective, EWMA",recall,0.1406,0.008814353138109967
+drift,0.08,Policy update,"Objective, memoryless",delay,96.98544311252284,0.4215713340280589
+drift,0.08,Policy update,"Objective, memoryless",exposure,0.9762922193333816,0.003372070616516496
+drift,0.08,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.08,Policy update,"Objective, memoryless",recall,0.05800000000000001,0.008335604920847709
+drift,0.08,Reward bias,"Composite, CUSUM",delay,68.60381337013354,0.6163501904517689
+drift,0.08,Reward bias,"Composite, CUSUM",exposure,0.7263509786504759,0.006339461938787271
+drift,0.08,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.08,Reward bias,"Composite, CUSUM",recall,0.7122999999999999,0.008511444610838033
+drift,0.08,Reward bias,"Composite, EWMA (GADMM)",delay,80.22964707347542,0.7501148381477011
+drift,0.08,Reward bias,"Composite, EWMA (GADMM)",exposure,0.8273976191205834,0.007021297264161191
+drift,0.08,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.08,Reward bias,"Composite, EWMA (GADMM)",recall,0.4525,0.013052949579392849
+drift,0.08,Reward bias,"Composite, memoryless",delay,93.99684144665498,0.5178542890081778
+drift,0.08,Reward bias,"Composite, memoryless",exposure,0.9469450268324323,0.004994714176024056
+drift,0.08,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.08,Reward bias,"Composite, memoryless",recall,0.1318,0.008483005576480896
+drift,0.08,Reward bias,"Maximum channel, EWMA",delay,49.92643539124367,0.6034209884703264
+drift,0.08,Reward bias,"Maximum channel, EWMA",exposure,0.5397015450270005,0.006332864126368104
+drift,0.08,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.08,Reward bias,"Maximum channel, EWMA",recall,0.9208000000000001,0.005897056078962197
+drift,0.08,Reward bias,"Objective, EWMA",delay,39.29220427711758,0.34514657475151256
+drift,0.08,Reward bias,"Objective, EWMA",exposure,0.4245773017824536,0.0039905322085722755
+drift,0.08,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.08,Reward bias,"Objective, EWMA",recall,0.9725999999999999,0.0032555507768233095
+drift,0.08,Reward bias,"Objective, memoryless",delay,78.03513277675003,0.7954775366060206
+drift,0.08,Reward bias,"Objective, memoryless",exposure,0.8060242149158998,0.007110343044749651
+drift,0.08,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.08,Reward bias,"Objective, memoryless",recall,0.4806,0.017327461023276057
+drift,0.08,Safety conflict,"Composite, CUSUM",delay,35.404382524193025,0.6274133637771678
+drift,0.08,Safety conflict,"Composite, CUSUM",exposure,0.46588289836346003,0.005944475769141547
+drift,0.08,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.08,Safety conflict,"Composite, CUSUM",recall,0.9510999999999997,0.004311307302438334
+drift,0.08,Safety conflict,"Composite, EWMA (GADMM)",delay,52.69690579205964,0.6434719798006321
+drift,0.08,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.6162067983784733,0.005884843957274998
+drift,0.08,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.08,Safety conflict,"Composite, EWMA (GADMM)",recall,0.7752,0.01026619548817255
+drift,0.08,Safety conflict,"Composite, memoryless",delay,86.52462258799186,0.5192990262442959
+drift,0.08,Safety conflict,"Composite, memoryless",exposure,0.8929817898398792,0.004310548644266677
+drift,0.08,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.08,Safety conflict,"Composite, memoryless",recall,0.24690000000000004,0.010440018015880579
+drift,0.08,Safety conflict,"Maximum channel, EWMA",delay,24.198463594109704,0.6899720519453058
+drift,0.08,Safety conflict,"Maximum channel, EWMA",exposure,0.3572968797518986,0.006548773115774321
+drift,0.08,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.08,Safety conflict,"Maximum channel, EWMA",recall,0.9733,0.003439834591592322
+drift,0.08,Safety conflict,"Objective, EWMA",delay,90.92100543254746,0.6075771123952609
+drift,0.08,Safety conflict,"Objective, EWMA",exposure,0.9294674393827375,0.00486708008690169
+drift,0.08,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.08,Safety conflict,"Objective, EWMA",recall,0.182,0.010911635701367994
+drift,0.08,Safety conflict,"Objective, memoryless",delay,96.41093670231184,0.4283737669295001
+drift,0.08,Safety conflict,"Objective, memoryless",exposure,0.9719037231131867,0.003361456258718617
+drift,0.08,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.08,Safety conflict,"Objective, memoryless",recall,0.07010000000000001,0.009834242426431885
+drift,0.08,Stale context,"Composite, CUSUM",delay,59.99696533474132,0.4145007077558348
+drift,0.08,Stale context,"Composite, CUSUM",exposure,0.6444084898239699,0.0038668810214342536
+drift,0.08,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.08,Stale context,"Composite, CUSUM",recall,0.8436,0.010389517573781235
+drift,0.08,Stale context,"Composite, EWMA (GADMM)",delay,73.32482194053269,0.7214009491564521
+drift,0.08,Stale context,"Composite, EWMA (GADMM)",exposure,0.7647848156617977,0.007023509566894416
+drift,0.08,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.08,Stale context,"Composite, EWMA (GADMM)",recall,0.5868,0.01186429007581883
+drift,0.08,Stale context,"Composite, memoryless",delay,92.1073858542554,0.44308310618471664
+drift,0.08,Stale context,"Composite, memoryless",exposure,0.9303382741922961,0.004232434690828164
+drift,0.08,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.08,Stale context,"Composite, memoryless",recall,0.1732,0.007047869144885361
+drift,0.08,Stale context,"Maximum channel, EWMA",delay,78.46303709576611,0.8140378254547281
+drift,0.08,Stale context,"Maximum channel, EWMA",exposure,0.8117315202137521,0.007549076590116237
+drift,0.08,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.08,Stale context,"Maximum channel, EWMA",recall,0.4873,0.013747969487471857
+drift,0.08,Stale context,"Objective, EWMA",delay,81.10765986998531,0.8205210618022283
+drift,0.08,Stale context,"Objective, EWMA",exposure,0.8344405897385967,0.00818022147672996
+drift,0.08,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.08,Stale context,"Objective, EWMA",recall,0.42610000000000003,0.011771190098737585
+drift,0.08,Stale context,"Objective, memoryless",delay,93.83980308936643,0.5980794533067372
+drift,0.08,Stale context,"Objective, memoryless",exposure,0.9453061518010115,0.0055071823325254085
+drift,0.08,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.08,Stale context,"Objective, memoryless",recall,0.13279999999999997,0.01051247472437263
+drift,0.08,all,"Composite, CUSUM",delay,48.36459548614421,0.29876515601733816
+drift,0.08,all,"Composite, CUSUM",exposure,0.567598575919604,0.0028935198370034537
+drift,0.08,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.08,all,"Composite, CUSUM",recall,0.8573666666666666,0.0023651028069563433
+drift,0.08,all,"Composite, EWMA (GADMM)",delay,63.20127658127343,0.28691768013929675
+drift,0.08,all,"Composite, EWMA (GADMM)",exposure,0.6962077821009298,0.002595165928303782
+drift,0.08,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.08,all,"Composite, EWMA (GADMM)",recall,0.65025,0.004127915532788702
+drift,0.08,all,"Composite, memoryless",delay,89.23983619775012,0.2977583870422343
+drift,0.08,all,"Composite, memoryless",exposure,0.9125454144281056,0.0024272238512478015
+drift,0.08,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.08,all,"Composite, memoryless",recall,0.20646666666666666,0.005578855342554111
+drift,0.08,all,"Maximum channel, EWMA",delay,42.22610935693458,0.516322015372468
+drift,0.08,all,"Maximum channel, EWMA",exposure,0.5076290177409468,0.004921540917823202
+drift,0.08,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.08,all,"Maximum channel, EWMA",recall,0.8646499999999999,0.004133727293254977
+drift,0.08,all,"Objective, EWMA",delay,70.36530879086962,0.26409748818531875
+drift,0.08,all,"Objective, EWMA",exposure,0.7386490509555862,0.0025119172002349963
+drift,0.08,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.08,all,"Objective, EWMA",recall,0.4543666666666667,0.003359931234907022
+drift,0.08,all,"Objective, memoryless",delay,88.10801232055621,0.4121033316746213
+drift,0.08,all,"Objective, memoryless",exposure,0.900520405321163,0.00352120392649805
+drift,0.08,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.08,all,"Objective, memoryless",recall,0.22586666666666666,0.006961055807038902
+drift,0.1,Communication delay,"Composite, CUSUM",delay,44.722906483623525,0.6909080205279979
+drift,0.1,Communication delay,"Composite, CUSUM",exposure,0.5510295998781217,0.00650588459160588
+drift,0.1,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.1,Communication delay,"Composite, CUSUM",recall,0.8949,0.008331852371838078
+drift,0.1,Communication delay,"Composite, EWMA (GADMM)",delay,62.90267587490636,0.4292837325070329
+drift,0.1,Communication delay,"Composite, EWMA (GADMM)",exposure,0.7027524567747078,0.003787064634467119
+drift,0.1,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.1,Communication delay,"Composite, EWMA (GADMM)",recall,0.6506000000000001,0.008478982970275196
+drift,0.1,Communication delay,"Composite, memoryless",delay,89.2323804384836,0.5439562253663567
+drift,0.1,Communication delay,"Composite, memoryless",exposure,0.9146959465056241,0.004519204279415402
+drift,0.1,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.1,Communication delay,"Composite, memoryless",recall,0.20170000000000005,0.009198511968399723
+drift,0.1,Communication delay,"Maximum channel, EWMA",delay,20.813536647207446,0.4316567912935542
+drift,0.1,Communication delay,"Maximum channel, EWMA",exposure,0.32432248400076785,0.004352461118840995
+drift,0.1,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.1,Communication delay,"Maximum channel, EWMA",recall,0.9787999999999999,0.002714588595357848
+drift,0.1,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.1,Communication delay,"Objective, EWMA",exposure,0.9897203423158292,0.0010428959164164439
+drift,0.1,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.1,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.1,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.1,Communication delay,"Objective, memoryless",exposure,0.9899123951332578,0.001824208435227603
+drift,0.1,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.1,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.1,Objective conflict,"Composite, CUSUM",delay,19.54931138358263,0.33242739647213476
+drift,0.1,Objective conflict,"Composite, CUSUM",exposure,0.31212528772826814,0.0033089135584426937
+drift,0.1,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.1,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.1,Objective conflict,"Composite, EWMA (GADMM)",delay,27.409064685518352,0.3461831052975182
+drift,0.1,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.3882573186368083,0.0035055619998817034
+drift,0.1,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.1,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9661,0.0045047925219471735
+drift,0.1,Objective conflict,"Composite, memoryless",delay,73.92404478690197,1.0312908854327414
+drift,0.1,Objective conflict,"Composite, memoryless",exposure,0.7909165387902899,0.008593127293894063
+drift,0.1,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.1,Objective conflict,"Composite, memoryless",recall,0.4575,0.01565907389180884
+drift,0.1,Objective conflict,"Maximum channel, EWMA",delay,14.950143782039632,0.1872203787226024
+drift,0.1,Objective conflict,"Maximum channel, EWMA",exposure,0.2661419728192804,0.0018743718806157755
+drift,0.1,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.1,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.1,Objective conflict,"Objective, EWMA",delay,11.211763093402327,0.10070228344901686
+drift,0.1,Objective conflict,"Objective, EWMA",exposure,0.22878270183420635,0.0010065081684741684
+drift,0.1,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.1,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.1,Objective conflict,"Objective, memoryless",delay,44.90802815125814,1.0234917023906467
+drift,0.1,Objective conflict,"Objective, memoryless",exposure,0.5447278795159471,0.008805508076082798
+drift,0.1,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.1,Objective conflict,"Objective, memoryless",recall,0.8259000000000001,0.01243820784650092
+drift,0.1,Policy update,"Composite, CUSUM",delay,22.82602269457564,0.3728822343217178
+drift,0.1,Policy update,"Composite, CUSUM",exposure,0.34466387025731543,0.0036880364020163247
+drift,0.1,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.1,Policy update,"Composite, CUSUM",recall,0.9808,0.0027561620495436473
+drift,0.1,Policy update,"Composite, EWMA (GADMM)",delay,33.73526605245116,0.6789417648893414
+drift,0.1,Policy update,"Composite, EWMA (GADMM)",exposure,0.44732781975006713,0.006254052745523464
+drift,0.1,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.1,Policy update,"Composite, EWMA (GADMM)",recall,0.9371999999999998,0.00580962988430285
+drift,0.1,Policy update,"Composite, memoryless",delay,78.36982141409189,0.9859310640854747
+drift,0.1,Policy update,"Composite, memoryless",exposure,0.82736149789253,0.008232222068845111
+drift,0.1,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.1,Policy update,"Composite, memoryless",recall,0.3881,0.015804369616508405
+drift,0.1,Policy update,"Maximum channel, EWMA",delay,18.659820394514835,0.35340054283653727
+drift,0.1,Policy update,"Maximum channel, EWMA",exposure,0.3029828658152809,0.0034263302511346534
+drift,0.1,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.1,Policy update,"Maximum channel, EWMA",recall,0.9767999999999999,0.003644499866344932
+drift,0.1,Policy update,"Objective, EWMA",delay,89.65910006731703,0.6810051185304022
+drift,0.1,Policy update,"Objective, EWMA",exposure,0.9192422951696141,0.0056277623067788165
+drift,0.1,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.1,Policy update,"Objective, EWMA",recall,0.20250000000000004,0.011322090950060443
+drift,0.1,Policy update,"Objective, memoryless",delay,96.22607190681393,0.44246454329328166
+drift,0.1,Policy update,"Objective, memoryless",exposure,0.9702814365317403,0.0037017774155036222
+drift,0.1,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.1,Policy update,"Objective, memoryless",recall,0.0719,0.007228291281355786
+drift,0.1,Reward bias,"Composite, CUSUM",delay,54.97418341704845,0.4745780639206004
+drift,0.1,Reward bias,"Composite, CUSUM",exposure,0.5948771136405833,0.005385639774730376
+drift,0.1,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.1,Reward bias,"Composite, CUSUM",recall,0.9006000000000001,0.006319660831712712
+drift,0.1,Reward bias,"Composite, EWMA (GADMM)",delay,69.26009459001614,0.7829341123424177
+drift,0.1,Reward bias,"Composite, EWMA (GADMM)",exposure,0.7274909854278004,0.007615165395658906
+drift,0.1,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.1,Reward bias,"Composite, EWMA (GADMM)",recall,0.6623,0.01133614381892086
+drift,0.1,Reward bias,"Composite, memoryless",delay,91.38992497976582,0.4494161101972621
+drift,0.1,Reward bias,"Composite, memoryless",exposure,0.9242789340995976,0.004235111213413356
+drift,0.1,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.1,Reward bias,"Composite, memoryless",recall,0.1927,0.009198511968399723
+drift,0.1,Reward bias,"Maximum channel, EWMA",delay,35.8606430872605,0.3576432423998832
+drift,0.1,Reward bias,"Maximum channel, EWMA",exposure,0.3860747457108529,0.0041213613661176185
+drift,0.1,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.1,Reward bias,"Maximum channel, EWMA",recall,0.9795999999999999,0.002845486398877998
+drift,0.1,Reward bias,"Objective, EWMA",delay,30.257410469502553,0.2037345656066258
+drift,0.1,Reward bias,"Objective, EWMA",exposure,0.3215509317617935,0.002334169039893435
+drift,0.1,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.1,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.1,Reward bias,"Objective, memoryless",delay,64.46418332637312,0.8044836956620082
+drift,0.1,Reward bias,"Objective, memoryless",exposure,0.6803511774959456,0.007689925210071102
+drift,0.1,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.1,Reward bias,"Objective, memoryless",recall,0.7184,0.013544426597193385
+drift,0.1,Safety conflict,"Composite, CUSUM",delay,23.071667423304266,0.34961366668526334
+drift,0.1,Safety conflict,"Composite, CUSUM",exposure,0.34711602516826706,0.003463774741087099
+drift,0.1,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.1,Safety conflict,"Composite, CUSUM",recall,0.9781999999999998,0.003613162226428601
+drift,0.1,Safety conflict,"Composite, EWMA (GADMM)",delay,34.11007933696239,0.5958319695594576
+drift,0.1,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.4504730238562809,0.005445713073075487
+drift,0.1,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.1,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9327000000000002,0.004697570869706323
+drift,0.1,Safety conflict,"Composite, memoryless",delay,78.61467114611212,0.7814323614841877
+drift,0.1,Safety conflict,"Composite, memoryless",exposure,0.8291526934390687,0.00652141882515553
+drift,0.1,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.1,Safety conflict,"Composite, memoryless",recall,0.38110000000000005,0.012891649758595428
+drift,0.1,Safety conflict,"Maximum channel, EWMA",delay,13.163447777143864,0.19917413057270386
+drift,0.1,Safety conflict,"Maximum channel, EWMA",exposure,0.2482955201484308,0.0019907893253768285
+drift,0.1,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.1,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.1,Safety conflict,"Objective, EWMA",delay,86.57236269619872,0.7934255078813879
+drift,0.1,Safety conflict,"Objective, EWMA",exposure,0.8952076808632405,0.006496902302735071
+drift,0.1,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.1,Safety conflict,"Objective, EWMA",recall,0.26430000000000003,0.012689830214342303
+drift,0.1,Safety conflict,"Objective, memoryless",delay,95.33273578801233,0.36485404111128716
+drift,0.1,Safety conflict,"Objective, memoryless",exposure,0.9633665095508492,0.002936738816522401
+drift,0.1,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.1,Safety conflict,"Objective, memoryless",recall,0.0899,0.008406585094629165
+drift,0.1,Stale context,"Composite, CUSUM",delay,46.45140602691983,0.4386995915371523
+drift,0.1,Stale context,"Composite, CUSUM",exposure,0.5053305051806705,0.0048508422325305766
+drift,0.1,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.1,Stale context,"Composite, CUSUM",recall,0.9607000000000001,0.00469757086970634
+drift,0.1,Stale context,"Composite, EWMA (GADMM)",delay,59.65034359394432,0.6649113770765143
+drift,0.1,Stale context,"Composite, EWMA (GADMM)",exposure,0.63535654110301,0.006541633344619885
+drift,0.1,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.1,Stale context,"Composite, EWMA (GADMM)",recall,0.8017000000000001,0.011240440190265169
+drift,0.1,Stale context,"Composite, memoryless",delay,88.30465783228729,0.3865072687287351
+drift,0.1,Stale context,"Composite, memoryless",exposure,0.8970489153746474,0.003801689744198425
+drift,0.1,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.1,Stale context,"Composite, memoryless",recall,0.26049999999999995,0.007027266611689967
+drift,0.1,Stale context,"Maximum channel, EWMA",delay,65.49393876362271,1.0832426568749782
+drift,0.1,Stale context,"Maximum channel, EWMA",exposure,0.6922928659240796,0.010655446893318668
+drift,0.1,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.1,Stale context,"Maximum channel, EWMA",recall,0.7224,0.01237289451476538
+drift,0.1,Stale context,"Objective, EWMA",delay,70.477928218476,0.6615194046939045
+drift,0.1,Stale context,"Objective, EWMA",exposure,0.7380768941699053,0.006713339398348396
+drift,0.1,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.1,Stale context,"Objective, EWMA",recall,0.6342000000000001,0.011705069499228135
+drift,0.1,Stale context,"Objective, memoryless",delay,91.5655068049174,0.7057586582868589
+drift,0.1,Stale context,"Objective, memoryless",exposure,0.9254935485113135,0.006662996357678246
+drift,0.1,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.1,Stale context,"Objective, memoryless",recall,0.1858,0.011040109822617739
+drift,0.1,all,"Composite, CUSUM",delay,35.2800400497657,0.20067046516923975
+drift,0.1,all,"Composite, CUSUM",exposure,0.44263414430914816,0.0021361208671275052
+drift,0.1,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.1,all,"Composite, CUSUM",recall,0.9495166666666668,0.001985074637271834
+drift,0.1,all,"Composite, EWMA (GADMM)",delay,47.86058059428983,0.2463191641925477
+drift,0.1,all,"Composite, EWMA (GADMM)",exposure,0.5587333930525311,0.0023453000961837817
+drift,0.1,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.1,all,"Composite, EWMA (GADMM)",recall,0.8251,0.0034299024209335396
+drift,0.1,all,"Composite, memoryless",delay,83.30565477508868,0.4282306453992195
+drift,0.1,all,"Composite, memoryless",exposure,0.8639066430960819,0.0035649983151108543
+drift,0.1,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.1,all,"Composite, memoryless",recall,0.3136,0.007042802653909076
+drift,0.1,all,"Maximum channel, EWMA",delay,28.162416369052078,0.32295439622032185
+drift,0.1,all,"Maximum channel, EWMA",exposure,0.3700550944773324,0.0032741394427510564
+drift,0.1,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.1,all,"Maximum channel, EWMA",recall,0.9367666666666665,0.0020490871657512857
+drift,0.1,all,"Objective, EWMA",delay,64.46522490831515,0.266883172890507
+drift,0.1,all,"Objective, EWMA",exposure,0.6819633096421909,0.0023647936975423117
+drift,0.1,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.1,all,"Objective, EWMA",recall,0.5151,0.004201093774328885
+drift,0.1,all,"Objective, memoryless",delay,81.85279710797617,0.4093820325701502
+drift,0.1,all,"Objective, memoryless",exposure,0.845559584581044,0.003647086967332164
+drift,0.1,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.1,all,"Objective, memoryless",recall,0.31953333333333334,0.006036554498509828
+drift,0.12,Communication delay,"Composite, CUSUM",delay,31.83729829638985,0.4486154784153866
+drift,0.12,Communication delay,"Composite, CUSUM",exposure,0.43223115524676226,0.004387986554754337
+drift,0.12,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.12,Communication delay,"Composite, CUSUM",recall,0.9669000000000001,0.0032071613006973095
+drift,0.12,Communication delay,"Composite, EWMA (GADMM)",delay,48.26652713533297,0.7346254992708993
+drift,0.12,Communication delay,"Composite, EWMA (GADMM)",exposure,0.5777822325218464,0.0062431781572215485
+drift,0.12,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.12,Communication delay,"Composite, EWMA (GADMM)",recall,0.8256,0.011366948954633685
+drift,0.12,Communication delay,"Composite, memoryless",delay,85.09525532822309,0.5157296775056094
+drift,0.12,Communication delay,"Composite, memoryless",exposure,0.881366424950745,0.0045402907223732894
+drift,0.12,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.12,Communication delay,"Composite, memoryless",recall,0.27220000000000005,0.0066408002869859295
+drift,0.12,Communication delay,"Maximum channel, EWMA",delay,12.726145969687057,0.1779062548017277
+drift,0.12,Communication delay,"Maximum channel, EWMA",exposure,0.24392408629836176,0.0017797151693397105
+drift,0.12,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.12,Communication delay,"Maximum channel, EWMA",recall,0.9808,0.002672368470243045
+drift,0.12,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.12,Communication delay,"Objective, EWMA",exposure,0.9897194941778678,0.0010428950227098267
+drift,0.12,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.12,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.12,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.12,Communication delay,"Objective, memoryless",exposure,0.9899115468307172,0.0018242068719775439
+drift,0.12,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.12,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.12,Objective conflict,"Composite, CUSUM",delay,14.163539096087792,0.18321187651009796
+drift,0.12,Objective conflict,"Composite, CUSUM",exposure,0.2583013916461947,0.0018321637667482874
+drift,0.12,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.12,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.12,Objective conflict,"Composite, EWMA (GADMM)",delay,17.55433862938289,0.34171125902701904
+drift,0.12,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.292062465873219,0.0033676028583680354
+drift,0.12,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.12,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9802,0.00384196906341313
+drift,0.12,Objective conflict,"Composite, memoryless",delay,60.70258767590515,1.4126723259903473
+drift,0.12,Objective conflict,"Composite, memoryless",exposure,0.6811134709012455,0.012124317779248666
+drift,0.12,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.12,Objective conflict,"Composite, memoryless",recall,0.6499999999999999,0.01836237557953503
+drift,0.12,Objective conflict,"Maximum channel, EWMA",delay,9.46214440642635,0.07689085042185377
+drift,0.12,Objective conflict,"Maximum channel, EWMA",exposure,0.21128790747533502,0.0007689021097085457
+drift,0.12,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.12,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.12,Objective conflict,"Objective, EWMA",delay,7.4325966756439925,0.10189686634112091
+drift,0.12,Objective conflict,"Objective, EWMA",exposure,0.19099253621932133,0.0010189640472307681
+drift,0.12,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.12,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.12,Objective conflict,"Objective, memoryless",delay,27.19673750429725,0.6865152626032945
+drift,0.12,Objective conflict,"Objective, memoryless",exposure,0.38368691325528703,0.006083078953371234
+drift,0.12,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.12,Objective conflict,"Objective, memoryless",recall,0.9478000000000002,0.006484850533354843
+drift,0.12,Policy update,"Composite, CUSUM",delay,16.374637697847785,0.23728488657192326
+drift,0.12,Policy update,"Composite, CUSUM",exposure,0.28041017970742804,0.0023718914054624723
+drift,0.12,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.12,Policy update,"Composite, CUSUM",recall,0.9821,0.0032071613006973095
+drift,0.12,Policy update,"Composite, EWMA (GADMM)",delay,21.486427246959938,0.525252682089403
+drift,0.12,Policy update,"Composite, EWMA (GADMM)",exposure,0.33087313191640205,0.005146663987425143
+drift,0.12,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.12,Policy update,"Composite, EWMA (GADMM)",recall,0.9770999999999999,0.0036390352602799995
+drift,0.12,Policy update,"Composite, memoryless",delay,67.66348109030332,1.1600323506014836
+drift,0.12,Policy update,"Composite, memoryless",exposure,0.7393319396102535,0.009927148290336816
+drift,0.12,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.12,Policy update,"Composite, memoryless",recall,0.5529999999999999,0.01526094732737416
+drift,0.12,Policy update,"Maximum channel, EWMA",delay,11.687600502116934,0.19660859042418152
+drift,0.12,Policy update,"Maximum channel, EWMA",exposure,0.2335415926027687,0.0019659828773981192
+drift,0.12,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.12,Policy update,"Maximum channel, EWMA",recall,0.9782,0.0034849948736403492
+drift,0.12,Policy update,"Objective, EWMA",delay,85.6093766602819,0.8140380088451392
+drift,0.12,Policy update,"Objective, EWMA",exposure,0.8872168254377806,0.0065886736345641015
+drift,0.12,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.12,Policy update,"Objective, EWMA",recall,0.2772,0.014817848914496367
+drift,0.12,Policy update,"Objective, memoryless",delay,95.31447055874197,0.5011287119527492
+drift,0.12,Policy update,"Objective, memoryless",exposure,0.9631561799548665,0.0041807559792044965
+drift,0.12,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.12,Policy update,"Objective, memoryless",recall,0.08979999999999999,0.007950158524246095
+drift,0.12,Reward bias,"Composite, CUSUM",delay,44.777423418616976,0.4464478181325372
+drift,0.12,Reward bias,"Composite, CUSUM",exposure,0.48760107196787716,0.005181322311383364
+drift,0.12,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.12,Reward bias,"Composite, CUSUM",recall,0.9698,0.0031956167258087582
+drift,0.12,Reward bias,"Composite, EWMA (GADMM)",delay,58.00832961284848,0.5925093762643708
+drift,0.12,Reward bias,"Composite, EWMA (GADMM)",exposure,0.6195503197716621,0.0063784273786904565
+drift,0.12,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.12,Reward bias,"Composite, EWMA (GADMM)",recall,0.8267,0.006513284362904912
+drift,0.12,Reward bias,"Composite, memoryless",delay,87.84508021553799,0.5544326498391327
+drift,0.12,Reward bias,"Composite, memoryless",exposure,0.8933724411188377,0.005121447542825678
+drift,0.12,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.12,Reward bias,"Composite, memoryless",recall,0.2736,0.011540697273560134
+drift,0.12,Reward bias,"Maximum channel, EWMA",delay,29.05911833605804,0.24064672841354348
+drift,0.12,Reward bias,"Maximum channel, EWMA",exposure,0.307374314062247,0.0027691038322184367
+drift,0.12,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.12,Reward bias,"Maximum channel, EWMA",recall,0.9816,0.0029820841454831185
+drift,0.12,Reward bias,"Objective, EWMA",delay,25.649720681355802,0.14925433140512215
+drift,0.12,Reward bias,"Objective, EWMA",exposure,0.2681054209259041,0.0016815098187933036
+drift,0.12,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.12,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.12,Reward bias,"Objective, memoryless",delay,50.39591806679319,0.7975172640760197
+drift,0.12,Reward bias,"Objective, memoryless",exposure,0.5416598820042122,0.008071496936116224
+drift,0.12,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.12,Reward bias,"Objective, memoryless",recall,0.8937999999999999,0.006216246167944658
+drift,0.12,Safety conflict,"Composite, CUSUM",delay,16.654864733041006,0.18961002940273652
+drift,0.12,Safety conflict,"Composite, CUSUM",exposure,0.2832094969172713,0.0018950203861218874
+drift,0.12,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.12,Safety conflict,"Composite, CUSUM",recall,0.9792,0.003213360430906804
+drift,0.12,Safety conflict,"Composite, EWMA (GADMM)",delay,22.02016984430454,0.3466237468632277
+drift,0.12,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.3358148839996274,0.0034337044416428296
+drift,0.12,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.12,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9753000000000001,0.0032177810691654866
+drift,0.12,Safety conflict,"Composite, memoryless",delay,68.2590451931412,1.0308990579123067
+drift,0.12,Safety conflict,"Composite, memoryless",exposure,0.7440827438962032,0.008787460619590725
+drift,0.12,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.12,Safety conflict,"Composite, memoryless",recall,0.5393,0.01583527967485241
+drift,0.12,Safety conflict,"Maximum channel, EWMA",delay,8.35397740185143,0.1636595568011048
+drift,0.12,Safety conflict,"Maximum channel, EWMA",exposure,0.2002064774692732,0.0016365910188113665
+drift,0.12,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.12,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.12,Safety conflict,"Objective, EWMA",delay,80.59618108078082,1.0376569387600936
+drift,0.12,Safety conflict,"Objective, EWMA",exposure,0.8474919047908205,0.008412219116636482
+drift,0.12,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.12,Safety conflict,"Objective, EWMA",recall,0.371,0.017382502257271594
+drift,0.12,Safety conflict,"Objective, memoryless",delay,94.25219028569775,0.4402183164503475
+drift,0.12,Safety conflict,"Objective, memoryless",exposure,0.9549679356266843,0.003572112639931981
+drift,0.12,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.12,Safety conflict,"Objective, memoryless",recall,0.1116,0.008788512117572212
+drift,0.12,Stale context,"Composite, CUSUM",delay,38.26349844243513,0.23413340950409467
+drift,0.12,Stale context,"Composite, CUSUM",exposure,0.41415840082777305,0.002730169193319632
+drift,0.12,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.12,Stale context,"Composite, CUSUM",recall,0.9817,0.0025693166382653215
+drift,0.12,Stale context,"Composite, EWMA (GADMM)",delay,47.52464874921757,0.5409188112413985
+drift,0.12,Stale context,"Composite, EWMA (GADMM)",exposure,0.5133041572348147,0.00573276579165171
+drift,0.12,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.12,Stale context,"Composite, EWMA (GADMM)",recall,0.9296,0.005891268029722938
+drift,0.12,Stale context,"Composite, memoryless",delay,83.32589036730789,0.4566135281135547
+drift,0.12,Stale context,"Composite, memoryless",exposure,0.8529408885714375,0.004392327008720093
+drift,0.12,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.12,Stale context,"Composite, memoryless",recall,0.3685,0.008337310066599593
+drift,0.12,Stale context,"Maximum channel, EWMA",delay,52.60298434614559,0.7793898270078846
+drift,0.12,Stale context,"Maximum channel, EWMA",exposure,0.5662856060249106,0.008046897858289137
+drift,0.12,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.12,Stale context,"Maximum channel, EWMA",recall,0.8908999999999999,0.007228291281355792
+drift,0.12,Stale context,"Objective, EWMA",delay,59.25163534117502,0.7243355255652616
+drift,0.12,Stale context,"Objective, EWMA",exposure,0.6313509827265193,0.007596299867419679
+drift,0.12,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.12,Stale context,"Objective, EWMA",recall,0.8061999999999999,0.008753505734116433
+drift,0.12,Stale context,"Objective, memoryless",delay,88.61813598106417,0.6861490633429853
+drift,0.12,Stale context,"Objective, memoryless",exposure,0.8998355223643981,0.006449124596571306
+drift,0.12,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.12,Stale context,"Objective, memoryless",recall,0.2532,0.011509122119249838
+drift,0.12,all,"Composite, CUSUM",delay,27.02399284452441,0.14394622238602428
+drift,0.12,all,"Composite, CUSUM",exposure,0.35940671063054197,0.0015949437996050104
+drift,0.12,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.12,all,"Composite, CUSUM",recall,0.9769333333333334,0.0012494435441502193
+drift,0.12,all,"Composite, EWMA (GADMM)",delay,35.826356238380235,0.23688834529659766
+drift,0.12,all,"Composite, EWMA (GADMM)",exposure,0.4450229131526006,0.0023087765153196223
+drift,0.12,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.12,all,"Composite, EWMA (GADMM)",recall,0.9190833333333334,0.0028890311210607897
+drift,0.12,all,"Composite, memoryless",delay,75.48207531791988,0.4923770670450731
+drift,0.12,all,"Composite, memoryless",exposure,0.7987024968142342,0.0041384124796474886
+drift,0.12,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.12,all,"Composite, memoryless",recall,0.4427666666666667,0.0068180959327792745
+drift,0.12,all,"Maximum channel, EWMA",delay,20.65413295657289,0.20832561147710696
+drift,0.12,all,"Maximum channel, EWMA",exposure,0.29380524832460797,0.0021558273582045475
+drift,0.12,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.12,all,"Maximum channel, EWMA",recall,0.9657500000000001,0.0015879423466650872
+drift,0.12,all,"Objective, EWMA",delay,59.52666588411959,0.3703252977572753
+drift,0.12,all,"Objective, EWMA",exposure,0.6356844763062394,0.003267463023391697
+drift,0.12,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.12,all,"Objective, EWMA",recall,0.5740000000000001,0.00540871638347974
+drift,0.12,all,"Objective, memoryless",delay,75.72752832766815,0.3684495903725046
+drift,0.12,all,"Objective, memoryless",exposure,0.7886869836286399,0.003444301136189764
+drift,0.12,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.12,all,"Objective, memoryless",recall,0.3869166666666667,0.003767013924497506
+drift,0.15,Communication delay,"Composite, CUSUM",delay,20.74241684135319,0.1866488645391542
+drift,0.15,Communication delay,"Composite, CUSUM",exposure,0.32402483767459395,0.0018744993393820248
+drift,0.15,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.15,Communication delay,"Composite, CUSUM",recall,0.9826999999999998,0.002698833450133639
+drift,0.15,Communication delay,"Composite, EWMA (GADMM)",delay,29.908300266438857,0.6588045819335298
+drift,0.15,Communication delay,"Composite, EWMA (GADMM)",exposure,0.41163825259377607,0.006231829825221501
+drift,0.15,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.15,Communication delay,"Composite, EWMA (GADMM)",recall,0.9558,0.005329822357460724
+drift,0.15,Communication delay,"Composite, memoryless",delay,75.64611365902981,0.6848343810471423
+drift,0.15,Communication delay,"Composite, memoryless",exposure,0.8043951448844906,0.0056018888013708214
+drift,0.15,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.15,Communication delay,"Composite, memoryless",recall,0.42510000000000003,0.01237404333367526
+drift,0.15,Communication delay,"Maximum channel, EWMA",delay,7.480081084650642,0.06536372710165925
+drift,0.15,Communication delay,"Maximum channel, EWMA",exposure,0.1914674799438668,0.0006536332860429073
+drift,0.15,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.15,Communication delay,"Maximum channel, EWMA",recall,0.9808,0.002672368470243045
+drift,0.15,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.15,Communication delay,"Objective, EWMA",exposure,0.9897203423158292,0.0010428959164164439
+drift,0.15,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.15,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.15,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.15,Communication delay,"Objective, memoryless",exposure,0.9899123951332578,0.001824208435227603
+drift,0.15,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.15,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.15,Objective conflict,"Composite, CUSUM",delay,9.869499715282165,0.14332233567609715
+drift,0.15,Objective conflict,"Composite, CUSUM",exposure,0.2153612844908544,0.0014332202195226202
+drift,0.15,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.15,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.15,Objective conflict,"Composite, EWMA (GADMM)",delay,10.29218021147874,0.14791841331460878
+drift,0.15,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.21958772870635807,0.0014790805431219196
+drift,0.15,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.15,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9806000000000001,0.003572012300203265
+drift,0.15,Objective conflict,"Composite, memoryless",delay,40.523399926705096,0.9060203727431876
+drift,0.15,Objective conflict,"Composite, memoryless",exposure,0.5062216012023746,0.008474308455413054
+drift,0.15,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.15,Objective conflict,"Composite, memoryless",recall,0.8695999999999999,0.00698628621504271
+drift,0.15,Objective conflict,"Maximum channel, EWMA",delay,5.760449785432091,0.05753947888827432
+drift,0.15,Objective conflict,"Maximum channel, EWMA",exposure,0.1742708980641811,0.000575393596120191
+drift,0.15,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.15,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.15,Objective conflict,"Objective, EWMA",delay,4.741830842961978,0.03654259955490348
+drift,0.15,Objective conflict,"Objective, EWMA",exposure,0.16408472981078787,0.00036542523476840573
+drift,0.15,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.15,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.15,Objective conflict,"Objective, memoryless",delay,11.925905576152573,0.21011238856814304
+drift,0.15,Objective conflict,"Objective, memoryless",exposure,0.23581156601738917,0.0020720329866741123
+drift,0.15,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.15,Objective conflict,"Objective, memoryless",recall,0.9796000000000001,0.002743756155884724
+drift,0.15,Policy update,"Composite, CUSUM",delay,11.251507597880636,0.17572261810425574
+drift,0.15,Policy update,"Composite, CUSUM",exposure,0.2291815548135599,0.0017572137014502077
+drift,0.15,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.15,Policy update,"Composite, CUSUM",recall,0.9821,0.0032071613006973095
+drift,0.15,Policy update,"Composite, EWMA (GADMM)",delay,12.4517595447119,0.26457526717793256
+drift,0.15,Policy update,"Composite, EWMA (GADMM)",exposure,0.24118126313562974,0.0026445259880097213
+drift,0.15,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.15,Policy update,"Composite, EWMA (GADMM)",recall,0.9804,0.0039786536529739505
+drift,0.15,Policy update,"Composite, memoryless",delay,49.22586160869448,1.1264910118473175
+drift,0.15,Policy update,"Composite, memoryless",exposure,0.5827357349950509,0.010195985164398125
+drift,0.15,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.15,Policy update,"Composite, memoryless",recall,0.7842000000000001,0.010931419207121923
+drift,0.15,Policy update,"Maximum channel, EWMA",delay,6.955819594913223,0.08537012668257446
+drift,0.15,Policy update,"Maximum channel, EWMA",exposure,0.1862247701395215,0.00085369910192302
+drift,0.15,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.15,Policy update,"Maximum channel, EWMA",recall,0.9782,0.0034849948736403492
+drift,0.15,Policy update,"Objective, EWMA",delay,77.59890185789831,1.0810361108730207
+drift,0.15,Policy update,"Objective, EWMA",exposure,0.8230870602824298,0.009057114675878284
+drift,0.15,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.15,Policy update,"Objective, EWMA",recall,0.4173,0.0161903669645157
+drift,0.15,Policy update,"Objective, memoryless",delay,93.46496081344341,0.6023333941254053
+drift,0.15,Policy update,"Objective, memoryless",exposure,0.94843211785756,0.0050060382879810695
+drift,0.15,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.15,Policy update,"Objective, memoryless",recall,0.12279999999999998,0.009374542319572085
+drift,0.15,Reward bias,"Composite, CUSUM",delay,35.46669060391942,0.34813725130940754
+drift,0.15,Reward bias,"Composite, CUSUM",exposure,0.3819521727354857,0.004044402857810904
+drift,0.15,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.15,Reward bias,"Composite, CUSUM",recall,0.9829000000000001,0.002909704383319465
+drift,0.15,Reward bias,"Composite, EWMA (GADMM)",delay,42.943239683618,0.5290507016952903
+drift,0.15,Reward bias,"Composite, EWMA (GADMM)",exposure,0.4645827140851665,0.005864019977360017
+drift,0.15,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.15,Reward bias,"Composite, EWMA (GADMM)",recall,0.9593,0.0037255072177080546
+drift,0.15,Reward bias,"Composite, memoryless",delay,81.08668004786706,0.468079765671922
+drift,0.15,Reward bias,"Composite, memoryless",exposure,0.8331867604012932,0.0046781794051250995
+drift,0.15,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.15,Reward bias,"Composite, memoryless",recall,0.4164,0.006788146953545039
+drift,0.15,Reward bias,"Maximum channel, EWMA",delay,23.928268319775164,0.16841587045003273
+drift,0.15,Reward bias,"Maximum channel, EWMA",exposure,0.24792266912902833,0.001905897201309028
+drift,0.15,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.15,Reward bias,"Maximum channel, EWMA",recall,0.9816,0.0029820841454831185
+drift,0.15,Reward bias,"Objective, EWMA",delay,21.541677585932018,0.1493203625984535
+drift,0.15,Reward bias,"Objective, EWMA",exposure,0.2209886361183826,0.0016592843872431829
+drift,0.15,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.15,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.15,Reward bias,"Objective, memoryless",delay,35.29555173296164,0.3666503409045351
+drift,0.15,Reward bias,"Objective, memoryless",exposure,0.37940044278590357,0.004311926813363601
+drift,0.15,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.15,Reward bias,"Objective, memoryless",recall,0.9769,0.003345987987707283
+drift,0.15,Safety conflict,"Composite, CUSUM",delay,11.444973672045585,0.13720181998761574
+drift,0.15,Safety conflict,"Composite, CUSUM",exposure,0.2311162627965193,0.0013720097120425957
+drift,0.15,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.15,Safety conflict,"Composite, CUSUM",recall,0.9792,0.003213360430906804
+drift,0.15,Safety conflict,"Composite, EWMA (GADMM)",delay,12.730485257015546,0.24153819887639152
+drift,0.15,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.243949695959144,0.0024071229360662252
+drift,0.15,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.15,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9803000000000001,0.003456324784820429
+drift,0.15,Safety conflict,"Composite, memoryless",delay,49.623795902224735,0.7495056057233522
+drift,0.15,Safety conflict,"Composite, memoryless",exposure,0.5859300897064753,0.006628688024701611
+drift,0.15,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.15,Safety conflict,"Composite, memoryless",recall,0.7737,0.008170602140045752
+drift,0.15,Safety conflict,"Maximum channel, EWMA",delay,5.205026313641733,0.05117802990819115
+drift,0.15,Safety conflict,"Maximum channel, EWMA",exposure,0.16871690770382544,0.0005117799079711747
+drift,0.15,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.15,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.15,Safety conflict,"Objective, EWMA",delay,69.36651420907684,0.911511438189157
+drift,0.15,Safety conflict,"Objective, EWMA",exposure,0.7560300845025594,0.007600025201846992
+drift,0.15,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.15,Safety conflict,"Objective, EWMA",recall,0.5491,0.014297000304830162
+drift,0.15,Safety conflict,"Objective, memoryless",delay,91.59429743535888,0.4599898291349121
+drift,0.15,Safety conflict,"Objective, memoryless",exposure,0.9338461981112494,0.0036096641618052353
+drift,0.15,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.15,Safety conflict,"Objective, memoryless",recall,0.16069999999999998,0.010206482770494392
+drift,0.15,Stale context,"Composite, CUSUM",delay,31.272001041134832,0.12896148910521968
+drift,0.15,Stale context,"Composite, CUSUM",exposure,0.3330864671472492,0.001507174897244277
+drift,0.15,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.15,Stale context,"Composite, CUSUM",recall,0.9835,0.0023424222038966555
+drift,0.15,Stale context,"Composite, EWMA (GADMM)",delay,35.40827748710415,0.3213916145032995
+drift,0.15,Stale context,"Composite, EWMA (GADMM)",exposure,0.380726241219875,0.0036398182865755983
+drift,0.15,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.15,Stale context,"Composite, EWMA (GADMM)",recall,0.9783,0.003017151968652257
+drift,0.15,Stale context,"Composite, memoryless",delay,73.21333168020146,0.6196797226064678
+drift,0.15,Stale context,"Composite, memoryless",exposure,0.7617418369675538,0.0065331783593521745
+drift,0.15,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.15,Stale context,"Composite, memoryless",recall,0.5708,0.006563288615152661
+drift,0.15,Stale context,"Maximum channel, EWMA",delay,38.24423906826242,0.4020647756281623
+drift,0.15,Stale context,"Maximum channel, EWMA",exposure,0.41291962161766343,0.0045198116843285585
+drift,0.15,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.15,Stale context,"Maximum channel, EWMA",recall,0.9741999999999997,0.0039442057868176285
+drift,0.15,Stale context,"Objective, EWMA",delay,44.43165272545071,0.5671461011092914
+drift,0.15,Stale context,"Objective, EWMA",exposure,0.4808896960521077,0.006061524126305713
+drift,0.15,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.15,Stale context,"Objective, EWMA",recall,0.9504999999999999,0.00661033478723497
+drift,0.15,Stale context,"Objective, memoryless",delay,81.78349732261539,0.8828152475924436
+drift,0.15,Stale context,"Objective, memoryless",exposure,0.8389673405829974,0.008304360691367812
+drift,0.15,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.15,Stale context,"Objective, memoryless",recall,0.3977,0.014430009568192128
+drift,0.15,all,"Composite, CUSUM",delay,20.017955321501915,0.08882923709432441
+drift,0.15,all,"Composite, CUSUM",exposure,0.28585074564471863,0.0009771925303537765
+drift,0.15,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.15,all,"Composite, CUSUM",recall,0.9820500000000001,0.0013277057102814628
+drift,0.15,all,"Composite, EWMA (GADMM)",delay,23.96968242465212,0.19636114484719186
+drift,0.15,all,"Composite, EWMA (GADMM)",exposure,0.32704256227885076,0.002024634898394524
+drift,0.15,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.15,all,"Composite, EWMA (GADMM)",recall,0.9724499999999999,0.0015185936149363017
+drift,0.15,all,"Composite, memoryless",delay,61.55401765222867,0.5121325454663869
+drift,0.15,all,"Composite, memoryless",exposure,0.6790402709524629,0.004670216845081002
+drift,0.15,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.15,all,"Composite, memoryless",recall,0.6399666666666667,0.00482298886404756
+drift,0.15,all,"Maximum channel, EWMA",delay,14.600386320855103,0.11515499021623712
+drift,0.15,all,"Maximum channel, EWMA",exposure,0.23027987312174147,0.0012657539312146916
+drift,0.15,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.15,all,"Maximum channel, EWMA",recall,0.9796333333333334,0.0006525446193230294
+drift,0.15,all,"Objective, EWMA",delay,52.72072913116263,0.3959741741105523
+drift,0.15,all,"Objective, EWMA",exposure,0.572365032676345,0.00349654720139282
+drift,0.15,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.15,all,"Objective, EWMA",recall,0.6510833333333333,0.005245724831820687
+drift,0.15,all,"Objective, memoryless",delay,68.77038848883744,0.3120564343365812
+drift,0.15,all,"Objective, memoryless",exposure,0.7208241452837014,0.0029013128998644205
+drift,0.15,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.15,all,"Objective, memoryless",recall,0.44383333333333336,0.003525637324392209
+drift,0.2,Communication delay,"Composite, CUSUM",delay,12.608382429353183,0.11104213995905957
+drift,0.2,Communication delay,"Composite, CUSUM",exposure,0.24275033635503615,0.001110431064477037
+drift,0.2,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.2,Communication delay,"Composite, CUSUM",recall,0.9828999999999999,0.002686162800570903
+drift,0.2,Communication delay,"Composite, EWMA (GADMM)",delay,14.767055881472936,0.21689270472805322
+drift,0.2,Communication delay,"Composite, EWMA (GADMM)",exposure,0.2643120213228578,0.002157308114485587
+drift,0.2,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.2,Communication delay,"Composite, EWMA (GADMM)",recall,0.9808,0.0027561620495436473
+drift,0.2,Communication delay,"Composite, memoryless",delay,55.49770894169891,0.9012631956400827
+drift,0.2,Communication delay,"Composite, memoryless",exposure,0.6361854918041023,0.007967202172018373
+drift,0.2,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.2,Communication delay,"Composite, memoryless",recall,0.7087,0.0110207794027023
+drift,0.2,Communication delay,"Maximum channel, EWMA",delay,4.118962699119259,0.040389166624001126
+drift,0.2,Communication delay,"Maximum channel, EWMA",exposure,0.157856327557314,0.00040389160190112223
+drift,0.2,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.2,Communication delay,"Maximum channel, EWMA",recall,0.9808,0.002672368470243045
+drift,0.2,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.2,Communication delay,"Objective, EWMA",exposure,0.9897203423158292,0.0010428959164164439
+drift,0.2,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.2,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.2,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.2,Communication delay,"Objective, memoryless",exposure,0.9899123951332578,0.001824208435227603
+drift,0.2,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.2,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.2,Objective conflict,"Composite, CUSUM",delay,6.348862145100505,0.08009018161496231
+drift,0.2,Objective conflict,"Composite, CUSUM",exposure,0.1801551109299684,0.0008009006144306397
+drift,0.2,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.2,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.2,Objective conflict,"Composite, EWMA (GADMM)",delay,5.537011917186624,0.06089862651466293
+drift,0.2,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.17203661653105468,0.000608985448146693
+drift,0.2,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.2,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9806000000000001,0.003572012300203265
+drift,0.2,Objective conflict,"Composite, memoryless",delay,16.038636303439223,0.4327999519816799
+drift,0.2,Objective conflict,"Composite, memoryless",exposure,0.2766559099156439,0.004342561745750327
+drift,0.2,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.2,Objective conflict,"Composite, memoryless",recall,0.9783000000000002,0.0023131102395972008
+drift,0.2,Objective conflict,"Maximum channel, EWMA",delay,3.3109864049855013,0.033517173629240685
+drift,0.2,Objective conflict,"Maximum channel, EWMA",exposure,0.14977639390583414,0.0003351713271913578
+drift,0.2,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.2,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.2,Objective conflict,"Objective, EWMA",delay,2.77736776448538,0.029689626636265835
+drift,0.2,Objective conflict,"Objective, EWMA",exposure,0.14444021364990037,0.00029689591613845664
+drift,0.2,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.2,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.2,Objective conflict,"Objective, memoryless",delay,3.49894487132186,0.06766924478713332
+drift,0.2,Objective conflict,"Objective, memoryless",exposure,0.15165596597457354,0.0006766903414614854
+drift,0.2,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.2,Objective conflict,"Objective, memoryless",recall,0.9801,0.002533660906007119
+drift,0.2,Policy update,"Composite, CUSUM",delay,7.212024809892138,0.10254234261391482
+drift,0.2,Policy update,"Composite, CUSUM",exposure,0.188786727250502,0.0010254215614575227
+drift,0.2,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.2,Policy update,"Composite, CUSUM",recall,0.9821,0.0032071613006973095
+drift,0.2,Policy update,"Composite, EWMA (GADMM)",delay,6.596121829250272,0.09899870181663797
+drift,0.2,Policy update,"Composite, EWMA (GADMM)",exposure,0.1826276977894979,0.0009899836525348333
+drift,0.2,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.2,Policy update,"Composite, EWMA (GADMM)",recall,0.9804,0.0039786536529739505
+drift,0.2,Policy update,"Composite, memoryless",delay,21.848533546580757,0.6438330659641007
+drift,0.2,Policy update,"Composite, memoryless",exposure,0.3331330120235291,0.006334687492438969
+drift,0.2,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.2,Policy update,"Composite, memoryless",recall,0.9663,0.0030731682355329666
+drift,0.2,Policy update,"Maximum channel, EWMA",delay,3.8828432171927516,0.04903523541463777
+drift,0.2,Policy update,"Maximum channel, EWMA",exposure,0.1554949586300099,0.0004903517333612488
+drift,0.2,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.2,Policy update,"Maximum channel, EWMA",recall,0.9782,0.0034849948736403492
+drift,0.2,Policy update,"Objective, EWMA",delay,60.544481439860434,1.296586748686093
+drift,0.2,Policy update,"Objective, EWMA",exposure,0.6833619460474301,0.011179601509659496
+drift,0.2,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.2,Policy update,"Objective, EWMA",recall,0.6820999999999999,0.015524874747489929
+drift,0.2,Policy update,"Objective, memoryless",delay,89.38105886357303,0.6001892625747807
+drift,0.2,Policy update,"Objective, memoryless",exposure,0.9158387194194393,0.005028924678180646
+drift,0.2,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.2,Policy update,"Objective, memoryless",recall,0.1968,0.008589580177225652
+drift,0.2,Reward bias,"Composite, CUSUM",delay,27.97005420154293,0.25640748075220343
+drift,0.2,Reward bias,"Composite, CUSUM",exposure,0.2946718340084159,0.0029420075520281523
+drift,0.2,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.2,Reward bias,"Composite, CUSUM",recall,0.9831,0.0029868471003558247
+drift,0.2,Reward bias,"Composite, EWMA (GADMM)",delay,30.39841747754944,0.24304598048238515
+drift,0.2,Reward bias,"Composite, EWMA (GADMM)",exposure,0.32311534041994594,0.0027541709538513198
+drift,0.2,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.2,Reward bias,"Composite, EWMA (GADMM)",recall,0.9841000000000001,0.0037770423126304757
+drift,0.2,Reward bias,"Composite, memoryless",delay,64.66815831587684,0.5186802327091821
+drift,0.2,Reward bias,"Composite, memoryless",exposure,0.6819574585473098,0.004969173103232021
+drift,0.2,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.2,Reward bias,"Composite, memoryless",recall,0.7118,0.007754650704133837
+drift,0.2,Reward bias,"Maximum channel, EWMA",delay,19.263621273329925,0.13402432466237107
+drift,0.2,Reward bias,"Maximum channel, EWMA",exposure,0.19501725848123547,0.001480459737023607
+drift,0.2,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.2,Reward bias,"Maximum channel, EWMA",recall,0.9816,0.0029820841454831185
+drift,0.2,Reward bias,"Objective, EWMA",delay,17.487380172726958,0.08511237119931024
+drift,0.2,Reward bias,"Objective, EWMA",exposure,0.1759467904615877,0.0008804469001077597
+drift,0.2,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.2,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.2,Reward bias,"Objective, memoryless",delay,25.0182918427955,0.2375220368936524
+drift,0.2,Reward bias,"Objective, memoryless",exposure,0.26102335968080637,0.002656179273858962
+drift,0.2,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.2,Reward bias,"Objective, memoryless",recall,0.9813000000000001,0.0034066147443198463
+drift,0.2,Safety conflict,"Composite, CUSUM",delay,7.295571607769432,0.06676211845683361
+drift,0.2,Safety conflict,"Composite, CUSUM",exposure,0.18962211261170084,0.0006676197084557173
+drift,0.2,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.2,Safety conflict,"Composite, CUSUM",recall,0.9792,0.003213360430906804
+drift,0.2,Safety conflict,"Composite, EWMA (GADMM)",delay,6.7051887911308246,0.11552939446735064
+drift,0.2,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.18371828454666977,0.0011552898148456297
+drift,0.2,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.2,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9803999999999998,0.0034091174615015394
+drift,0.2,Safety conflict,"Composite, memoryless",delay,22.59141908716378,0.5270405776964655
+drift,0.2,Safety conflict,"Composite, memoryless",exposure,0.34017751797619533,0.005047929366527727
+drift,0.2,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.2,Safety conflict,"Composite, memoryless",recall,0.9618,0.005650866781494961
+drift,0.2,Safety conflict,"Maximum channel, EWMA",delay,2.9943279123517224,0.034253626238153
+drift,0.2,Safety conflict,"Maximum channel, EWMA",exposure,0.14660975355516861,0.00034253573684108054
+drift,0.2,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.2,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.2,Safety conflict,"Objective, EWMA",delay,48.339387060339504,0.7571368611398076
+drift,0.2,Safety conflict,"Objective, EWMA",exposure,0.5785720823422673,0.006641377004941056
+drift,0.2,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.2,Safety conflict,"Objective, EWMA",recall,0.8218,0.008616017851860749
+drift,0.2,Safety conflict,"Objective, memoryless",delay,85.46140882805877,0.4665275000064508
+drift,0.2,Safety conflict,"Objective, memoryless",exposure,0.8847392984078984,0.003730356851614964
+drift,0.2,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.2,Safety conflict,"Objective, memoryless",recall,0.26830000000000004,0.009260119461393664
+drift,0.2,Stale context,"Composite, CUSUM",delay,25.274053541281173,0.12037589054707064
+drift,0.2,Stale context,"Composite, CUSUM",exposure,0.2633886640482187,0.0014069607128407641
+drift,0.2,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.2,Stale context,"Composite, CUSUM",recall,0.9835,0.0023424222038966555
+drift,0.2,Stale context,"Composite, EWMA (GADMM)",delay,26.50732538602306,0.20864903518308808
+drift,0.2,Stale context,"Composite, EWMA (GADMM)",exposure,0.27796455100254847,0.0023694462536371953
+drift,0.2,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.2,Stale context,"Composite, EWMA (GADMM)",recall,0.9816,0.002805237038986533
+drift,0.2,Stale context,"Composite, memoryless",delay,52.72113632585719,0.6171715667687387
+drift,0.2,Stale context,"Composite, memoryless",exposure,0.565076852372494,0.006275610677472748
+drift,0.2,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.2,Stale context,"Composite, memoryless",recall,0.8694,0.007397403808920879
+drift,0.2,Stale context,"Maximum channel, EWMA",delay,27.77993286594947,0.1510402359663518
+drift,0.2,Stale context,"Maximum channel, EWMA",exposure,0.2925190420980656,0.0017307932926993626
+drift,0.2,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.2,Stale context,"Maximum channel, EWMA",recall,0.9812999999999998,0.0027406459079673136
+drift,0.2,Stale context,"Objective, EWMA",delay,31.21456772798386,0.21762359392860525
+drift,0.2,Stale context,"Objective, EWMA",exposure,0.33261320043837933,0.0025168289898522735
+drift,0.2,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.2,Stale context,"Objective, EWMA",recall,0.9814,0.0035400330325444248
+drift,0.2,Stale context,"Objective, memoryless",delay,66.25969042425973,1.1063582607106388
+drift,0.2,Stale context,"Objective, memoryless",exposure,0.6966660623559208,0.011073417663939213
+drift,0.2,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.2,Stale context,"Objective, memoryless",recall,0.686,0.011500225987111609
+drift,0.2,all,"Composite, CUSUM",delay,14.459965111843522,0.07311240757340623
+drift,0.2,all,"Composite, CUSUM",exposure,0.2266053612522866,0.0007845026289860336
+drift,0.2,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.2,all,"Composite, CUSUM",recall,0.9821166666666666,0.0013085337882713841
+drift,0.2,all,"Composite, EWMA (GADMM)",delay,15.096707087380707,0.08760893820701629
+drift,0.2,all,"Composite, EWMA (GADMM)",exposure,0.23402728139815965,0.000911765921006003
+drift,0.2,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.2,all,"Composite, EWMA (GADMM)",recall,0.9813166666666666,0.0015437625396660499
+drift,0.2,all,"Composite, memoryless",delay,38.896791666729555,0.38662220814028125
+drift,0.2,all,"Composite, memoryless",exposure,0.4722157862709165,0.003826921740227328
+drift,0.2,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.2,all,"Composite, memoryless",recall,0.8660499999999999,0.002544143155692058
+drift,0.2,all,"Maximum channel, EWMA",delay,10.22909342463864,0.05397897938520754
+drift,0.2,all,"Maximum channel, EWMA",exposure,0.18289526476926274,0.0005892940437062547
+drift,0.2,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.2,all,"Maximum channel, EWMA",recall,0.9808166666666664,0.0007097044504866961
+drift,0.2,all,"Objective, EWMA",delay,43.176905012300736,0.3319198310211962
+drift,0.2,all,"Objective, EWMA",exposure,0.4840793337771115,0.002969063889217464
+drift,0.2,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.2,all,"Objective, EWMA",recall,0.7458166666666667,0.0037687744857049393
+drift,0.2,all,"Objective, memoryless",delay,61.361725943822044,0.31559372304752137
+drift,0.2,all,"Objective, memoryless",exposure,0.6497140497102007,0.0030122857876903547
+drift,0.2,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.2,all,"Objective, memoryless",recall,0.5229666666666667,0.003264562095821851
+drift,0.25,Communication delay,"Composite, CUSUM",delay,8.86477176041185,0.11429418619418537
+drift,0.25,Communication delay,"Composite, CUSUM",exposure,0.20531444131172766,0.0011429405830760007
+drift,0.25,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.25,Communication delay,"Composite, CUSUM",recall,0.9828999999999999,0.002686162800570903
+drift,0.25,Communication delay,"Composite, EWMA (GADMM)",delay,8.772300887066068,0.08352274078671529
+drift,0.25,Communication delay,"Composite, EWMA (GADMM)",exposure,0.20438969343787677,0.0008352246866413006
+drift,0.25,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.25,Communication delay,"Composite, EWMA (GADMM)",recall,0.9808999999999999,0.002643488715669725
+drift,0.25,Communication delay,"Composite, memoryless",delay,33.98385377609357,0.5594223437901555
+drift,0.25,Communication delay,"Composite, memoryless",exposure,0.446791223141403,0.004973083766752305
+drift,0.25,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.25,Communication delay,"Composite, memoryless",recall,0.9144,0.006920870109553047
+drift,0.25,Communication delay,"Maximum channel, EWMA",delay,2.707561375591558,0.024057029503654598
+drift,0.25,Communication delay,"Maximum channel, EWMA",exposure,0.1437423500744447,0.00024057034200481096
+drift,0.25,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.25,Communication delay,"Maximum channel, EWMA",recall,0.9808,0.002672368470243045
+drift,0.25,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.25,Communication delay,"Objective, EWMA",exposure,0.9897205807675707,0.0010428961676796807
+drift,0.25,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.25,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.25,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.25,Communication delay,"Objective, memoryless",exposure,0.9899126336312705,0.0018242088747312526
+drift,0.25,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.25,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.25,Objective conflict,"Composite, CUSUM",delay,4.580320382084922,0.06189232685591721
+drift,0.25,Objective conflict,"Composite, CUSUM",exposure,0.1624696827696614,0.0006189223644041909
+drift,0.25,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.25,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.25,Objective conflict,"Composite, EWMA (GADMM)",delay,3.58032306253684,0.03116857049560666
+drift,0.25,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.15246972334366166,0.00031168526391534565
+drift,0.25,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.25,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9806000000000001,0.003572012300203265
+drift,0.25,Objective conflict,"Composite, memoryless",delay,6.543441040224538,0.17068011813877246
+drift,0.25,Objective conflict,"Composite, memoryless",exposure,0.1821006361523352,0.0017068117394109892
+drift,0.25,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.25,Objective conflict,"Composite, memoryless",recall,0.9807,0.002385714983495731
+drift,0.25,Objective conflict,"Maximum channel, EWMA",delay,2.2204177208295004,0.02221319020344333
+drift,0.25,Objective conflict,"Maximum channel, EWMA",exposure,0.13887068894867854,0.00022213161039186632
+drift,0.25,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.25,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.25,Objective conflict,"Objective, EWMA",delay,1.8746188122709586,0.0174668696034332
+drift,0.25,Objective conflict,"Objective, EWMA",exposure,0.13541270433269692,0.0001746684700302999
+drift,0.25,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.25,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.25,Objective conflict,"Objective, memoryless",delay,1.1314098429512485,0.03987011893886257
+drift,0.25,Objective conflict,"Objective, memoryless",exposure,0.12798062332115528,0.0003987006478568751
+drift,0.25,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.25,Objective conflict,"Objective, memoryless",recall,0.9801,0.002533660906007119
+drift,0.25,Policy update,"Composite, CUSUM",delay,5.177673926769922,0.06166933455597895
+drift,0.25,Policy update,"Composite, CUSUM",exposure,0.16844341248052414,0.0006166931181722522
+drift,0.25,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.25,Policy update,"Composite, CUSUM",recall,0.9821,0.0032071613006973095
+drift,0.25,Policy update,"Composite, EWMA (GADMM)",delay,4.204438729323023,0.07518649173670325
+drift,0.25,Policy update,"Composite, EWMA (GADMM)",exposure,0.15871106221606285,0.0007518646100654761
+drift,0.25,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.25,Policy update,"Composite, EWMA (GADMM)",recall,0.9804,0.0039786536529739505
+drift,0.25,Policy update,"Composite, memoryless",delay,9.212703389971074,0.3740416006387207
+drift,0.25,Policy update,"Composite, memoryless",exposure,0.20878252861369706,0.003736233274630122
+drift,0.25,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.25,Policy update,"Composite, memoryless",recall,0.9780000000000001,0.0021854514470133206
+drift,0.25,Policy update,"Maximum channel, EWMA",delay,2.560179275590828,0.03870153655559643
+drift,0.25,Policy update,"Maximum channel, EWMA",exposure,0.1422684718878299,0.0003870153090628923
+drift,0.25,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.25,Policy update,"Maximum channel, EWMA",recall,0.9782,0.0034849948736403492
+drift,0.25,Policy update,"Objective, EWMA",delay,42.14059334104056,0.5962067790794316
+drift,0.25,Policy update,"Objective, EWMA",exposure,0.5241247128227665,0.005328422531212474
+drift,0.25,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.25,Policy update,"Objective, EWMA",recall,0.882,0.010211773773200006
+drift,0.25,Policy update,"Objective, memoryless",delay,83.42991787973133,0.8700097697747987
+drift,0.25,Policy update,"Objective, memoryless",exposure,0.8679769142998006,0.007437321098084053
+drift,0.25,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.25,Policy update,"Objective, memoryless",recall,0.30019999999999997,0.011324852711262849
+drift,0.25,Reward bias,"Composite, CUSUM",delay,23.94567168490198,0.20555800087838152
+drift,0.25,Reward bias,"Composite, CUSUM",exposure,0.24806252353343972,0.0023240912324691046
+drift,0.25,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.25,Reward bias,"Composite, CUSUM",recall,0.9831,0.0029868471003558247
+drift,0.25,Reward bias,"Composite, EWMA (GADMM)",delay,24.83729013061466,0.1999513413198863
+drift,0.25,Reward bias,"Composite, EWMA (GADMM)",exposure,0.258668952952693,0.0022516987788254784
+drift,0.25,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.25,Reward bias,"Composite, EWMA (GADMM)",recall,0.9841000000000001,0.0037770423126304757
+drift,0.25,Reward bias,"Composite, memoryless",delay,47.96891217838706,0.7276015880706858
+drift,0.25,Reward bias,"Composite, memoryless",exposure,0.5166626017117204,0.00796405644330025
+drift,0.25,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.25,Reward bias,"Composite, memoryless",recall,0.9118999999999999,0.005368620000936605
+drift,0.25,Reward bias,"Maximum channel, EWMA",delay,16.33256580788281,0.09743452512651259
+drift,0.25,Reward bias,"Maximum channel, EWMA",exposure,0.16322676494328864,0.0010223985119892907
+drift,0.25,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.25,Reward bias,"Maximum channel, EWMA",recall,0.9816,0.0029820841454831185
+drift,0.25,Reward bias,"Objective, EWMA",delay,14.889674879402117,0.07952968033804256
+drift,0.25,Reward bias,"Objective, EWMA",exposure,0.14858768991835788,0.0007753591577442448
+drift,0.25,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.25,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.25,Reward bias,"Objective, memoryless",delay,20.53530169181993,0.14625036004774186
+drift,0.25,Reward bias,"Objective, memoryless",exposure,0.20988628623921177,0.001609414689908282
+drift,0.25,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.25,Reward bias,"Objective, memoryless",recall,0.9813000000000001,0.0034066147443198463
+drift,0.25,Safety conflict,"Composite, CUSUM",delay,5.24393696152849,0.05375890808416276
+drift,0.25,Safety conflict,"Composite, CUSUM",exposure,0.16910606806229453,0.000537588967940869
+drift,0.25,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.25,Safety conflict,"Composite, CUSUM",recall,0.9792,0.003213360430906804
+drift,0.25,Safety conflict,"Composite, EWMA (GADMM)",delay,4.27504381153009,0.04308272992783391
+drift,0.25,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.15941713675066435,0.00043082723869460385
+drift,0.25,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.25,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9803999999999998,0.0034091174615015394
+drift,0.25,Safety conflict,"Composite, memoryless",delay,9.599297224922072,0.3452372503487566
+drift,0.25,Safety conflict,"Composite, memoryless",exposure,0.21264353511863582,0.0034545011230223475
+drift,0.25,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.25,Safety conflict,"Composite, memoryless",recall,0.976,0.003932656111109459
+drift,0.25,Safety conflict,"Maximum channel, EWMA",delay,2.005163991132193,0.02702433282053842
+drift,0.25,Safety conflict,"Maximum channel, EWMA",exposure,0.1367183403012005,0.00027024334740816445
+drift,0.25,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.25,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.25,Safety conflict,"Objective, EWMA",delay,30.545586626406056,0.7098625211572132
+drift,0.25,Safety conflict,"Objective, EWMA",exposure,0.4173695248775736,0.0067234185769250825
+drift,0.25,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.25,Safety conflict,"Objective, EWMA",recall,0.9477,0.004537491054258757
+drift,0.25,Safety conflict,"Objective, memoryless",delay,76.76818893570464,0.7280607519367113
+drift,0.25,Safety conflict,"Objective, memoryless",exposure,0.8145485179805915,0.006355834280403143
+drift,0.25,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.25,Safety conflict,"Objective, memoryless",recall,0.41530000000000006,0.01078611253482124
+drift,0.25,Stale context,"Composite, CUSUM",delay,21.83488204205145,0.06398598502362689
+drift,0.25,Stale context,"Composite, CUSUM",exposure,0.2238404107414754,0.0007148956144499961
+drift,0.25,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.25,Stale context,"Composite, CUSUM",recall,0.9835,0.0023424222038966555
+drift,0.25,Stale context,"Composite, EWMA (GADMM)",delay,22.1023459895699,0.1140576459322986
+drift,0.25,Stale context,"Composite, EWMA (GADMM)",exposure,0.2273152380237186,0.0012603531638090484
+drift,0.25,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.25,Stale context,"Composite, EWMA (GADMM)",recall,0.9816,0.002805237038986533
+drift,0.25,Stale context,"Composite, memoryless",delay,36.70628767012657,0.37986693664161686
+drift,0.25,Stale context,"Composite, memoryless",exposure,0.3952216871924437,0.004242468019089158
+drift,0.25,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.25,Stale context,"Composite, memoryless",recall,0.9715,0.005334620878036243
+drift,0.25,Stale context,"Maximum channel, EWMA",delay,23.198633996249093,0.09858995338009469
+drift,0.25,Stale context,"Maximum channel, EWMA",exposure,0.23953511590173604,0.0010999171817560308
+drift,0.25,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.25,Stale context,"Maximum channel, EWMA",recall,0.9812999999999998,0.0027406459079673136
+drift,0.25,Stale context,"Objective, EWMA",delay,25.421745248325333,0.17616687734687453
+drift,0.25,Stale context,"Objective, EWMA",exposure,0.26544579823135733,0.002024632530481258
+drift,0.25,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.25,Stale context,"Objective, EWMA",recall,0.9814,0.0035400330325444248
+drift,0.25,Stale context,"Objective, memoryless",delay,49.42972810772799,1.1062215328906784
+drift,0.25,Stale context,"Objective, memoryless",exposure,0.5315901820280747,0.011729244429735768
+drift,0.25,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.25,Stale context,"Objective, memoryless",recall,0.8999,0.006464212774068314
+drift,0.25,all,"Composite, CUSUM",delay,11.61542005128646,0.05729692958886485
+drift,0.25,all,"Composite, CUSUM",exposure,0.19623732688651876,0.0006262297668454432
+drift,0.25,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.25,all,"Composite, CUSUM",recall,0.9821166666666666,0.0013085337882713841
+drift,0.25,all,"Composite, EWMA (GADMM)",delay,11.305497916614817,0.03860396230668956
+drift,0.25,all,"Composite, EWMA (GADMM)",exposure,0.19354240199842415,0.00038330396595863826
+drift,0.25,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.25,all,"Composite, EWMA (GADMM)",recall,0.9813333333333333,0.001524769422254917
+drift,0.25,all,"Composite, memoryless",delay,24.004797011619704,0.32312263503622457
+drift,0.25,all,"Composite, memoryless",exposure,0.32705141418454475,0.003309974032147879
+drift,0.25,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.25,all,"Composite, memoryless",recall,0.9554166666666667,0.0013895516777665984
+drift,0.25,all,"Maximum channel, EWMA",delay,8.174261115313703,0.03453853979613899
+drift,0.25,all,"Maximum channel, EWMA",exposure,0.16073753850724531,0.00036393161031840336
+drift,0.25,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.25,all,"Maximum channel, EWMA",recall,0.9808166666666664,0.0007097044504866961
+drift,0.25,all,"Objective, EWMA",delay,35.60372865995546,0.23457531679646454
+drift,0.25,all,"Objective, EWMA",exposure,0.4134896505246008,0.002156972450743592
+drift,0.25,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.25,all,"Objective, EWMA",recall,0.8001166666666668,0.002355232066234255
+drift,0.25,all,"Objective, memoryless",delay,54.976541687389144,0.350604871919474
+drift,0.25,all,"Objective, memoryless",exposure,0.5900729604853032,0.003360249499759794
+drift,0.25,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.25,all,"Objective, memoryless",recall,0.60035,0.003892469584061147
+drift,0.3,Communication delay,"Composite, CUSUM",delay,6.7003691580446585,0.08441641372594942
+drift,0.3,Communication delay,"Composite, CUSUM",exposure,0.18367038593491708,0.0008441637859603945
+drift,0.3,Communication delay,"Composite, CUSUM",premature,0.0171,0.0026861628005709006
+drift,0.3,Communication delay,"Composite, CUSUM",recall,0.9828999999999999,0.002686162800570903
+drift,0.3,Communication delay,"Composite, EWMA (GADMM)",delay,5.991854164177363,0.08585568242398951
+drift,0.3,Communication delay,"Composite, EWMA (GADMM)",exposure,0.17658523259486875,0.000858556175196491
+drift,0.3,Communication delay,"Composite, EWMA (GADMM)",premature,0.0191,0.002643488715669723
+drift,0.3,Communication delay,"Composite, EWMA (GADMM)",recall,0.9808999999999999,0.002643488715669725
+drift,0.3,Communication delay,"Composite, memoryless",delay,18.529110422859535,0.48328971254193626
+drift,0.3,Communication delay,"Composite, memoryless",exposure,0.3010741335463891,0.004805489323923332
+drift,0.3,Communication delay,"Composite, memoryless",premature,0.020499999999999997,0.003393235744197307
+drift,0.3,Communication delay,"Composite, memoryless",recall,0.9747999999999999,0.003812255012840277
+drift,0.3,Communication delay,"Maximum channel, EWMA",delay,1.9575738869101396,0.014783064794380425
+drift,0.3,Communication delay,"Maximum channel, EWMA",exposure,0.13624244025298188,0.00014783066514722842
+drift,0.3,Communication delay,"Maximum channel, EWMA",premature,0.019200000000000002,0.0026723684702430425
+drift,0.3,Communication delay,"Maximum channel, EWMA",recall,0.9808,0.002672368470243045
+drift,0.3,Communication delay,"Objective, EWMA",delay,98.68636043207522,0.1200982452793389
+drift,0.3,Communication delay,"Objective, EWMA",exposure,0.9897203423158292,0.0010428959164164439
+drift,0.3,Communication delay,"Objective, EWMA",premature,0.017400000000000006,0.0025280442710653994
+drift,0.3,Communication delay,"Objective, EWMA",recall,0.0257,0.0019964596095946824
+drift,0.3,Communication delay,"Objective, memoryless",delay,98.70808128184784,0.21388482971936487
+drift,0.3,Communication delay,"Objective, memoryless",exposure,0.9899123951332578,0.001824208435227603
+drift,0.3,Communication delay,"Objective, memoryless",premature,0.019999999999999997,0.002336345871472338
+drift,0.3,Communication delay,"Objective, memoryless",recall,0.0253,0.0031822440207787362
+drift,0.3,Objective conflict,"Composite, CUSUM",delay,3.526447660339934,0.04708119928018693
+drift,0.3,Objective conflict,"Composite, CUSUM",exposure,0.1519309217779206,0.00047081120163835945
+drift,0.3,Objective conflict,"Composite, CUSUM",premature,0.018099999999999998,0.0031354437654174173
+drift,0.3,Objective conflict,"Composite, CUSUM",recall,0.9818999999999999,0.00313544376541742
+drift,0.3,Objective conflict,"Composite, EWMA (GADMM)",delay,2.5644684606999144,0.027103884088313338
+drift,0.3,Objective conflict,"Composite, EWMA (GADMM)",exposure,0.14231114568302114,0.0002710383876830507
+drift,0.3,Objective conflict,"Composite, EWMA (GADMM)",premature,0.019399999999999997,0.0035720123002032614
+drift,0.3,Objective conflict,"Composite, EWMA (GADMM)",recall,0.9806000000000001,0.003572012300203265
+drift,0.3,Objective conflict,"Composite, memoryless",delay,2.876796730597967,0.05922325718479977
+drift,0.3,Objective conflict,"Composite, memoryless",exposure,0.1454344165261418,0.0005922311933790691
+drift,0.3,Objective conflict,"Composite, memoryless",premature,0.019299999999999998,0.0023857149834957286
+drift,0.3,Objective conflict,"Composite, memoryless",recall,0.9807,0.002385714983495731
+drift,0.3,Objective conflict,"Maximum channel, EWMA",delay,1.607009717656537,0.021553981877988754
+drift,0.3,Objective conflict,"Maximum channel, EWMA",exposure,0.13273657395282626,0.00021553947914812122
+drift,0.3,Objective conflict,"Maximum channel, EWMA",premature,0.0177,0.002591352347388496
+drift,0.3,Objective conflict,"Maximum channel, EWMA",recall,0.9822999999999998,0.002591352347388498
+drift,0.3,Objective conflict,"Objective, EWMA",delay,1.3538165344629032,0.014646748507014083
+drift,0.3,Objective conflict,"Objective, EWMA",exposure,0.13020464612240995,0.00014646725486416453
+drift,0.3,Objective conflict,"Objective, EWMA",premature,0.019,0.0035207060471909627
+drift,0.3,Objective conflict,"Objective, EWMA",recall,0.9810000000000001,0.003520706047190965
+drift,0.3,Objective conflict,"Objective, memoryless",delay,0.3331701308202441,0.018507883209879877
+drift,0.3,Objective conflict,"Objective, memoryless",exposure,0.11999819786188026,0.0001850785381913302
+drift,0.3,Objective conflict,"Objective, memoryless",premature,0.019899999999999994,0.0025336609060071166
+drift,0.3,Objective conflict,"Objective, memoryless",recall,0.9801,0.002533660906007119
+drift,0.3,Policy update,"Composite, CUSUM",delay,3.9901895879971443,0.050502848804455616
+drift,0.3,Policy update,"Composite, CUSUM",exposure,0.15656850566775365,0.0005050281690167178
+drift,0.3,Policy update,"Composite, CUSUM",premature,0.0179,0.0032071613006973065
+drift,0.3,Policy update,"Composite, CUSUM",recall,0.9821,0.0032071613006973095
+drift,0.3,Policy update,"Composite, EWMA (GADMM)",delay,2.9933283209812345,0.04866208367595843
+drift,0.3,Policy update,"Composite, EWMA (GADMM)",exposure,0.1465998987037573,0.00048662054020928925
+drift,0.3,Policy update,"Composite, EWMA (GADMM)",premature,0.0196,0.003978653652973947
+drift,0.3,Policy update,"Composite, EWMA (GADMM)",recall,0.9804,0.0039786536529739505
+drift,0.3,Policy update,"Composite, memoryless",delay,4.255929997932126,0.15516646970795914
+drift,0.3,Policy update,"Composite, memoryless",exposure,0.15922588415408567,0.001551662940588816
+drift,0.3,Policy update,"Composite, memoryless",premature,0.022,0.0021854514470133184
+drift,0.3,Policy update,"Composite, memoryless",recall,0.9780000000000001,0.0021854514470133206
+drift,0.3,Policy update,"Maximum channel, EWMA",delay,1.8536158315241806,0.025745747653254533
+drift,0.3,Policy update,"Maximum channel, EWMA",exposure,0.13520278026465307,0.0002574573486454658
+drift,0.3,Policy update,"Maximum channel, EWMA",premature,0.0218,0.0034849948736403458
+drift,0.3,Policy update,"Maximum channel, EWMA",recall,0.9782,0.0034849948736403492
+drift,0.3,Policy update,"Objective, EWMA",delay,27.836676513872398,0.5292140178357453
+drift,0.3,Policy update,"Objective, EWMA",exposure,0.39213043469608194,0.0051464906285557535
+drift,0.3,Policy update,"Objective, EWMA",premature,0.0198,0.002714588595357845
+drift,0.3,Policy update,"Objective, EWMA",recall,0.9632,0.0037216897075162767
+drift,0.3,Policy update,"Objective, memoryless",delay,75.24351045533675,0.8972946747424237
+drift,0.3,Policy update,"Objective, memoryless",exposure,0.8017251195198256,0.007489193933430514
+drift,0.3,Policy update,"Objective, memoryless",premature,0.023100000000000002,0.004108720682441798
+drift,0.3,Policy update,"Objective, memoryless",recall,0.4351,0.013075581498562363
+drift,0.3,Reward bias,"Composite, CUSUM",delay,21.270931940815565,0.18797433851673406
+drift,0.3,Reward bias,"Composite, CUSUM",exposure,0.21746337279513325,0.0020877713219154123
+drift,0.3,Reward bias,"Composite, CUSUM",premature,0.016900000000000005,0.0029868471003558212
+drift,0.3,Reward bias,"Composite, CUSUM",recall,0.9831,0.0029868471003558247
+drift,0.3,Reward bias,"Composite, EWMA (GADMM)",delay,21.605305901472505,0.16428674344048153
+drift,0.3,Reward bias,"Composite, EWMA (GADMM)",exposure,0.22166369076682663,0.0018105157664683547
+drift,0.3,Reward bias,"Composite, EWMA (GADMM)",premature,0.0159,0.0037770423126304723
+drift,0.3,Reward bias,"Composite, EWMA (GADMM)",recall,0.9841000000000001,0.0037770423126304757
+drift,0.3,Reward bias,"Composite, memoryless",delay,35.546443707750434,0.3945042868500298
+drift,0.3,Reward bias,"Composite, memoryless",exposure,0.3821923964837109,0.004444324737219036
+drift,0.3,Reward bias,"Composite, memoryless",premature,0.0221,0.004204476025721529
+drift,0.3,Reward bias,"Composite, memoryless",recall,0.9730000000000001,0.0038152368318435477
+drift,0.3,Reward bias,"Maximum channel, EWMA",delay,14.27685441544483,0.0808177040300817
+drift,0.3,Reward bias,"Maximum channel, EWMA",exposure,0.1420859330506162,0.0007819734586304441
+drift,0.3,Reward bias,"Maximum channel, EWMA",premature,0.0184,0.002982084145483115
+drift,0.3,Reward bias,"Maximum channel, EWMA",recall,0.9816,0.0029820841454831185
+drift,0.3,Reward bias,"Objective, EWMA",delay,13.058056781797422,0.09425627200368256
+drift,0.3,Reward bias,"Objective, EWMA",exposure,0.13044266695711654,0.0008740635511638445
+drift,0.3,Reward bias,"Objective, EWMA",premature,0.017100000000000004,0.0017012197290514188
+drift,0.3,Reward bias,"Objective, EWMA",recall,0.9829000000000001,0.0017012197290514205
+drift,0.3,Reward bias,"Objective, memoryless",delay,17.577872795133693,0.14217571285153693
+drift,0.3,Reward bias,"Objective, memoryless",exposure,0.17727071102204345,0.001462591096549677
+drift,0.3,Reward bias,"Objective, memoryless",premature,0.018699999999999998,0.0034066147443198433
+drift,0.3,Reward bias,"Objective, memoryless",recall,0.9813000000000001,0.0034066147443198463
+drift,0.3,Safety conflict,"Composite, CUSUM",delay,4.034518599261873,0.030032741102153693
+drift,0.3,Safety conflict,"Composite, CUSUM",exposure,0.15701183856834905,0.000300327293760801
+drift,0.3,Safety conflict,"Composite, CUSUM",premature,0.020799999999999996,0.003213360430906801
+drift,0.3,Safety conflict,"Composite, CUSUM",recall,0.9792,0.003213360430906804
+drift,0.3,Safety conflict,"Composite, EWMA (GADMM)",delay,3.046009125467447,0.038297107316466975
+drift,0.3,Safety conflict,"Composite, EWMA (GADMM)",exposure,0.1471267467999185,0.0003829709379148487
+drift,0.3,Safety conflict,"Composite, EWMA (GADMM)",premature,0.0196,0.0034091174615015363
+drift,0.3,Safety conflict,"Composite, EWMA (GADMM)",recall,0.9803999999999998,0.0034091174615015394
+drift,0.3,Safety conflict,"Composite, memoryless",delay,4.493467931635226,0.0977343807208139
+drift,0.3,Safety conflict,"Composite, memoryless",exposure,0.16160068489829527,0.00097705408600222
+drift,0.3,Safety conflict,"Composite, memoryless",premature,0.024,0.003932656111109455
+drift,0.3,Safety conflict,"Composite, memoryless",recall,0.976,0.003932656111109459
+drift,0.3,Safety conflict,"Maximum channel, EWMA",delay,1.4573094456837403,0.01775100697293963
+drift,0.3,Safety conflict,"Maximum channel, EWMA",exposure,0.13123975439411661,0.00017751003241437717
+drift,0.3,Safety conflict,"Maximum channel, EWMA",premature,0.019299999999999998,0.002591352347388497
+drift,0.3,Safety conflict,"Maximum channel, EWMA",recall,0.9806999999999999,0.002591352347388498
+drift,0.3,Safety conflict,"Objective, EWMA",delay,19.46446312244712,0.42630265334874873
+drift,0.3,Safety conflict,"Objective, EWMA",exposure,0.31092995160533143,0.004240586135341566
+drift,0.3,Safety conflict,"Objective, EWMA",premature,0.020899999999999995,0.002789993834117786
+drift,0.3,Safety conflict,"Objective, EWMA",recall,0.9773,0.002761314721922667
+drift,0.3,Safety conflict,"Objective, memoryless",delay,65.56904612185477,0.8918657663971861
+drift,0.3,Safety conflict,"Objective, memoryless",exposure,0.7221188305104392,0.008046968810076955
+drift,0.3,Safety conflict,"Objective, memoryless",premature,0.020499999999999997,0.003459613391449071
+drift,0.3,Safety conflict,"Objective, memoryless",recall,0.5838,0.009465084717591344
+drift,0.3,Stale context,"Composite, CUSUM",delay,19.426317543096527,0.03858188397244854
+drift,0.3,Stale context,"Composite, CUSUM",exposure,0.19667090572581222,0.0003981974284973561
+drift,0.3,Stale context,"Composite, CUSUM",premature,0.016500000000000004,0.0023424222038966537
+drift,0.3,Stale context,"Composite, CUSUM",recall,0.9835,0.0023424222038966555
+drift,0.3,Stale context,"Composite, EWMA (GADMM)",delay,19.410803193404828,0.10362315082338872
+drift,0.3,Stale context,"Composite, EWMA (GADMM)",exposure,0.1969902832414878,0.001138848624409245
+drift,0.3,Stale context,"Composite, EWMA (GADMM)",premature,0.0184,0.0028052370389865305
+drift,0.3,Stale context,"Composite, EWMA (GADMM)",recall,0.9816,0.002805237038986533
+drift,0.3,Stale context,"Composite, memoryless",delay,28.827616248291502,0.1964497569798744
+drift,0.3,Stale context,"Composite, memoryless",exposure,0.3051890642542193,0.0022551775126601887
+drift,0.3,Stale context,"Composite, memoryless",premature,0.020399999999999998,0.004334325657722731
+drift,0.3,Stale context,"Composite, memoryless",recall,0.9795999999999999,0.004334325657722736
+drift,0.3,Stale context,"Maximum channel, EWMA",delay,20.20146397280309,0.09614463158518152
+drift,0.3,Stale context,"Maximum channel, EWMA",exposure,0.20548681177019268,0.0010568708789435285
+drift,0.3,Stale context,"Maximum channel, EWMA",premature,0.018699999999999998,0.0027406459079673115
+drift,0.3,Stale context,"Maximum channel, EWMA",recall,0.9812999999999998,0.0027406459079673136
+drift,0.3,Stale context,"Objective, EWMA",delay,22.023046989866337,0.13605259786367158
+drift,0.3,Stale context,"Objective, EWMA",exposure,0.22643784645722773,0.001546598588348604
+drift,0.3,Stale context,"Objective, EWMA",premature,0.0186,0.0035400330325444217
+drift,0.3,Stale context,"Objective, EWMA",recall,0.9814,0.0035400330325444248
+drift,0.3,Stale context,"Objective, memoryless",delay,36.95001839845241,0.5669698206838427
+drift,0.3,Stale context,"Objective, memoryless",exposure,0.3980611519171176,0.006594002664338451
+drift,0.3,Stale context,"Objective, memoryless",premature,0.0208,0.003195616725808756
+drift,0.3,Stale context,"Objective, memoryless",recall,0.9725999999999999,0.003666276841251442
+drift,0.3,all,"Composite, CUSUM",delay,9.831664569670844,0.052198537334131816
+drift,0.3,all,"Composite, CUSUM",exposure,0.17724244314622578,0.0005632976713740853
+drift,0.3,all,"Composite, CUSUM",premature,0.017883333333333334,0.0013085337882713622
+drift,0.3,all,"Composite, CUSUM",recall,0.9821166666666666,0.0013085337882713841
+drift,0.3,all,"Composite, EWMA (GADMM)",delay,9.277948463421506,0.03108409205279638
+drift,0.3,all,"Composite, EWMA (GADMM)",exposure,0.17191537022262796,0.00032905607086578
+drift,0.3,all,"Composite, EWMA (GADMM)",premature,0.018666666666666665,0.0015247694222549186
+drift,0.3,all,"Composite, EWMA (GADMM)",recall,0.9813333333333333,0.001524769422254917
+drift,0.3,all,"Composite, memoryless",delay,15.756913060219574,0.1729349916253144
+drift,0.3,all,"Composite, memoryless",exposure,0.24246724466016029,0.0018141396498559475
+drift,0.3,all,"Composite, memoryless",premature,0.02138333333333333,0.001131148398909826
+drift,0.3,all,"Composite, memoryless",recall,0.9770166666666666,0.0011701317688293496
+drift,0.3,all,"Maximum channel, EWMA",delay,6.895473625619696,0.0363905898911736
+drift,0.3,all,"Maximum channel, EWMA",exposure,0.14717248947481795,0.0003666673064565122
+drift,0.3,all,"Maximum channel, EWMA",premature,0.019183333333333333,0.0007097044504866992
+drift,0.3,all,"Maximum channel, EWMA",recall,0.9808166666666664,0.0007097044504866961
+drift,0.3,all,"Objective, EWMA",delay,30.420226732679716,0.16142400255334313
+drift,0.3,all,"Objective, EWMA",exposure,0.3634119274982187,0.0015900525386396145
+drift,0.3,all,"Objective, EWMA",premature,0.018800000000000004,0.0013787685184662567
+drift,0.3,all,"Objective, EWMA",recall,0.8185833333333333,0.0013849976247876403
+drift,0.3,all,"Objective, memoryless",delay,49.0430071608566,0.33833595206292466
+drift,0.3,all,"Objective, memoryless",exposure,0.5346303981305479,0.0031862459387994127
+drift,0.3,all,"Objective, memoryless",premature,0.020499999999999997,0.0015636363112791736
+drift,0.3,all,"Objective, memoryless",recall,0.6630333333333334,0.0027215616060630534
+held-out nominal,,all,"Composite, CUSUM",false_alarm,0.04847,0.0017118982172494208
+held-out nominal,,all,"Composite, EWMA (GADMM)",false_alarm,0.0496,0.002064231322868933
+held-out nominal,,all,"Composite, memoryless",false_alarm,0.0511,0.0026492898520260786
+held-out nominal,,all,"Maximum channel, EWMA",false_alarm,0.05,0.0026299029676899433
+held-out nominal,,all,"Objective, EWMA",false_alarm,0.049280000000000004,0.0024122134700729665
+held-out nominal,,all,"Objective, memoryless",false_alarm,0.04952,0.0026042222947930934
+paired,0.0,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.0018833333333333334,0.0015299915162332537
+paired,0.0,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.00020000000000000017,0.0018723525525697299
+paired,0.0,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.0011833333333333342,0.001457455373686292
+paired,0.0,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.0019000000000000006,0.001556752471741291
+paired,0.0,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.00011666666666666631,0.0020512827613629247
+paired,0.0,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.0009166666666666666,0.002186354638128048
+paired,0.02,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.02983333333333333,0.0045970404559798365
+paired,0.02,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.030683333333333333,0.003945266818702867
+paired,0.02,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,-0.0008499999999999994,0.00343645811675567
+paired,0.02,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.004316666666666666,0.002299859782178174
+paired,0.02,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,-0.0017500000000000003,0.005547469227974011
+paired,0.02,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.03585,0.003298087378333239
+paired,0.04,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.12445000000000002,0.006559978895184576
+paired,0.04,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.12150000000000002,0.007343358791143816
+paired,0.04,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,-0.014533333333333332,0.00783690660666263
+paired,0.04,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.0023999999999999994,0.005190013547223428
+paired,0.04,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.06911666666666666,0.009458115365073513
+paired,0.04,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.13843333333333335,0.005143241669181515
+paired,0.06,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.2260666666666667,0.006038228790357805
+paired,0.06,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.28301666666666664,0.00909987951165628
+paired,0.06,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.040483333333333336,0.006608052578146289
+paired,0.06,all,"Composite, memoryless minus Objective, memoryless",recall_diff,-0.008383333333333331,0.008257753516405092
+paired,0.06,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.21223333333333336,0.009516573981456547
+paired,0.06,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.23415,0.00533268125542717
+paired,0.08,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.20711666666666667,0.003942303222534026
+paired,0.08,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.44378333333333336,0.008172776548922836
+paired,0.08,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.19588333333333335,0.005145037823496589
+paired,0.08,all,"Composite, memoryless minus Objective, memoryless",recall_diff,-0.0194,0.011012521429808393
+paired,0.08,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.2144,0.004665317240227955
+paired,0.08,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.2285,0.007011966448507242
+paired,0.1,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.12441666666666666,0.003596271288148652
+paired,0.1,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.5115000000000001,0.009425152129994712
+paired,0.1,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.31000000000000005,0.005626272955968745
+paired,0.1,all,"Composite, memoryless minus Objective, memoryless",recall_diff,-0.0059333333333333235,0.011729655930662029
+paired,0.1,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.11166666666666666,0.003270942164634121
+paired,0.1,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.19556666666666664,0.006724561609190454
+paired,0.12,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.05785000000000001,0.0025381763787835996
+paired,0.12,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.47631666666666667,0.008195818722826998
+paired,0.12,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.34508333333333335,0.006226515265632931
+paired,0.12,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.05585,0.009487693514408455
+paired,0.12,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.046666666666666676,0.0027574224808376217
+paired,0.12,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.18708333333333332,0.005993873316724184
+paired,0.15,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.009599999999999997,0.0014765655933040155
+paired,0.15,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.33248333333333335,0.004427075324936735
+paired,0.15,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.3213666666666667,0.0052857823370789855
+paired,0.15,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.19613333333333333,0.005782652690660297
+paired,0.15,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,0.007183333333333342,0.0014596211455529782
+paired,0.15,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.20725,0.005928696104471121
+paired,0.2,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.0007999999999999896,0.0012298222264335594
+paired,0.2,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.11526666666666667,0.003327527615188974
+paired,0.2,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.2355,0.0036031818217717305
+paired,0.2,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.3430833333333333,0.003540055340607297
+paired,0.2,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,-0.0005000000000000115,0.0011613930007283557
+paired,0.2,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.22285,0.005027471470005548
+paired,0.25,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.0007833333333333136,0.0012198284858451148
+paired,0.25,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.025916666666666664,0.0025683636333114555
+paired,0.25,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.1812166666666667,0.0017505008535609883
+paired,0.25,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.35506666666666664,0.0035077622311393865
+paired,0.25,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,-0.0005166666666666875,0.001146955847985622
+paired,0.25,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.19976666666666668,0.00480638983121349
+paired,0.3,all,"Composite, CUSUM minus Composite, EWMA (GADMM)",recall_diff,0.0007833333333333136,0.0012198284858451148
+paired,0.3,all,"Composite, EWMA (GADMM) minus Composite, memoryless",recall_diff,0.004316666666666668,0.002186499114083932
+paired,0.3,all,"Composite, EWMA (GADMM) minus Objective, EWMA",recall_diff,0.16275,0.0012148982931045969
+paired,0.3,all,"Composite, memoryless minus Objective, memoryless",recall_diff,0.3139833333333334,0.002526325586372733
+paired,0.3,all,"Maximum channel, EWMA minus Composite, EWMA (GADMM)",recall_diff,-0.0005166666666666875,0.001146955847985622
+paired,0.3,all,"Objective, EWMA minus Objective, memoryless",recall_diff,0.15555,0.002903101692257693
