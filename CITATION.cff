@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the data or code."
+title: "Goal-drift monitoring for multi-agent industrial maintenance: synthetic data and code"
+type: software
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+authors:
+  - family-names: Mannayee
+    given-names: Giriraj
+    affiliation: "Vellore Institute of Technology, Vellore, India"
+keywords:
+  - goal drift
+  - multi-agent systems
+  - industrial maintenance
+  - runtime monitoring
+  - EWMA
+  - CUSUM
+  - Monte Carlo simulation
