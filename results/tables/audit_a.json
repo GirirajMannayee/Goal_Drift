@@ -1,0 +1,43 @@
+{
+ "parity": {
+  "detect": {
+   "r2": 0.9921562340444801,
+   "max_abs_diff": 0.052499999999999936,
+   "share_within_1p96": 0.9428571428571428
+  },
+  "deviation": {
+   "r2": 0.9995047206830479,
+   "max_abs_diff": 0.010560081921674236,
+   "share_within_1p96": 0.9428571428571428
+  },
+  "downtime": {
+   "r2": 0.9996302591540719,
+   "max_abs_diff": 0.008361362163090913,
+   "share_within_1p96": 1.0
+  },
+  "recovery": {
+   "r2": 0.9987725126289739,
+   "max_abs_diff": 3.441681528793893,
+   "share_within_1p96": 0.9428571428571428
+  },
+  "unsafe": {
+   "r2": 0.9994154356553139,
+   "max_abs_diff": 0.00437952583772061,
+   "share_within_1p96": 1.0
+  }
+ },
+ "within_cell_corr_with_detection": {
+  "deviation": 0.013866003300252741,
+  "recovery": -0.7338974649434734,
+  "downtime": -0.0224892404116482,
+  "unsafe": 0.014274004849253646
+ },
+ "eta2_architecture": {
+  "deviation": 0.8665908864993895,
+  "recovery": 0.7102096515295581,
+  "downtime": 0.8710005032968539,
+  "unsafe": 0.7490427606809077
+ },
+ "breakeven_overhead_price_downtime": 8.837961202422395,
+ "clip_share_deviation_rule_based": 0.01375
+}
